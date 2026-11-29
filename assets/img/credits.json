@@ -1,0 +1,82 @@
+{
+ "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+ "photos": [
+  {
+   "file": "photo-f40825215.webp",
+   "files": [
+    "photo-f40825215-500.webp",
+    "photo-f40825215-960.webp",
+    "photo-f40825215-1280.webp",
+    "photo-f40825215.webp",
+    "photo-f40825215-780x975.webp"
+   ],
+   "id": "f40825215",
+   "alt": "New vESD app 141121-F-HE996-005",
+   "by": "Airman 1st Class David Bernal Del Agua",
+   "licence": "Public domain",
+   "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:New_vESD_app_141121-F-HE996-005.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f30343877.webp",
+   "files": [
+    "photo-f30343877-500.webp",
+    "photo-f30343877-960.webp",
+    "photo-f30343877.webp"
+   ],
+   "id": "f30343877",
+   "alt": "Backlit keyboard",
+   "by": "Colin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Backlit_keyboard.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f122493523.webp",
+   "files": [
+    "photo-f122493523-500.webp",
+    "photo-f122493523-960.webp",
+    "photo-f122493523.webp"
+   ],
+   "id": "f122493523",
+   "alt": "Hand on computer keyboard",
+   "by": "Soumil Kumar",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Hand_on_computer_keyboard.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f62734295.webp",
+   "files": [
+    "photo-f62734295-500.webp",
+    "photo-f62734295-960.webp",
+    "photo-f62734295.webp"
+   ],
+   "id": "f62734295",
+   "alt": "Keyboard with fingers",
+   "by": "Cangjie6",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Keyboard_with_fingers.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f186624327.webp",
+   "files": [
+    "photo-f186624327-500.webp",
+    "photo-f186624327-960.webp",
+    "photo-f186624327.webp"
+   ],
+   "id": "f186624327",
+   "alt": "Person writing in notebook while using laptop at a modern workspace",
+   "by": "Shixart1985",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Person_writing_in_notebook_while_using_laptop_at_a_modern_workspace.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ]
+}

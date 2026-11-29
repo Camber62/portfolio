@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="ru" data-lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Алексей Захаркин — Middle Frontend Engineer</title>
+<meta name="description" content="Middle frontend-разработчик: React, TypeScript, 11+ Moodle-плагинов в проде. Рязань, remote. Открыт к офферам.">
+<meta property="og:title" content="Алексей Захаркин — Middle Frontend Engineer">
+<meta property="og:description" content="Middle frontend-разработчик: React, TypeScript, 11+ Moodle-плагинов в проде.">
+<meta property="og:image" content="share.jpg">
+<meta name="theme-color" content="#0B0C0E">
+<link rel="alternate" hreflang="ru" href="?lang=ru">
+<link rel="alternate" hreflang="en" href="?lang=en">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Onest:wght@400;500;600;700;800&family=Unbounded:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css?v=build58">
+<script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+<a class="skip" href="#hero" data-i18n="skip">К содержимому</a>
+
+<header class="top">
+  <a class="top__brand" href="#hero"><b>AZ</b> <span data-i18n="brandName">Алексей Захаркин</span></a>
+  <nav class="top__nav" aria-label="Main">
+    <a href="#education" data-i18n="navEdu">Обучение</a>
+    <a href="#experience" data-i18n="navExp">Опыт</a>
+    <a href="#stack" data-i18n="navStack">Стек</a>
+    <a href="#tools" data-i18n="navTools">Инструменты</a>
+    <a href="#screens" data-i18n="navWork">Экраны</a>
+    <a href="#contact" data-i18n="navHire">Контакт</a>
+  </nav>
+  <div class="top__end">
+    <div class="lang" role="group" data-i18n-aria="langLabel" aria-label="Язык">
+      <button type="button" data-lang-option="ru" aria-pressed="true">RU</button>
+      <button type="button" data-lang-option="en" aria-pressed="false">EN</button>
+    </div>
+    <a class="btn" href="mailto:camber62@mail.ru" data-i18n="ctaEmail">Напишите мне на почту</a>
+    <a class="btn btn--ghost" href="https://t.me/camber62" data-i18n="ctaTg">Напишите мне в ТГ</a>
+  </div>
+</header>
+
+<main>
+  <!-- 1. Hero -->
+  <section class="hero" id="hero" aria-labelledby="hero-h" data-enter>
+    <div class="grid hero__grid">
+      <div class="hero__copy">
+        <p class="mono status"><i></i> <span data-i18n="status">Открыт к офферам</span> — <span data-i18n="heroLoc">РЯЗАНЬ / УДАЛЁННО</span></p>
+        <h1 class="hero__name" id="hero-h" data-i18n="heroName" data-i18n-html="true">Алексей<br>Захаркин</h1>
+        <p class="hero__role" data-i18n="heroH1">Middle Frontend-разработчик</p>
+        <p class="hero__lead" data-i18n="heroLead">Делаю React и TypeScript интерфейсы. ~3 года коммерции: 11+ Moodle-плагинов в проде у 10+ клиентов.</p>
+        <div class="hero__cta">
+          <a class="btn" href="mailto:camber62@mail.ru" data-i18n="ctaEmail">Напишите мне на почту</a>
+          <a class="btn btn--ghost" href="https://t.me/camber62" data-i18n="ctaTg">Напишите мне в ТГ</a>
+        </div>
+      </div>
+      <div class="hero__exhibit">
+        <figure class="exhibit exhibit--photo">
+          <img src="assets/img/portrait.jpg?v=4" width="576" height="1024" alt="" data-zoom data-i18n-alt="heroPhotoAlt">
+          <figcaption class="mono" data-i18n="heroCap">портрет / Рязань</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="score" aria-label="Proof">
+    <div class="grid score__row">
+      <div>
+        <b><span data-count data-to="3" data-prefix="~">0</span></b>
+        <span class="mono" data-i18n="factExp">Опыт</span>
+      </div>
+      <div>
+        <b><span data-count data-to="10" data-suffix="+">0</span></b>
+        <span class="mono" data-i18n="factClients">Клиенты</span>
+      </div>
+      <div>
+        <b><span data-count data-to="11" data-suffix="+">0</span></b>
+        <span class="mono" data-i18n="factPlugins">Плагины</span>
+      </div>
+      <div>
+        <b><span data-scramble data-text="Remote">Remote</span></b>
+        <span class="mono" data-i18n="factBase">База</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section class="section" id="education" aria-labelledby="edu-h">
+    <div class="grid">
+      <p class="mono label">// 02 · education</p>
+      <div class="build__head">
+        <h2 id="edu-h" data-i18n="eduH">Обучение</h2>
+        <p class="lead" data-i18n="eduP">Университет, курсы и практика.</p>
+      </div>
+      <div class="edu-reel" data-edu-reel style="--i:0">
+        <div class="edu-reel__pin">
+          <div class="edu-reel__hint edu-reel__hint--up" data-edu-hint="up" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true">
+              <path d="M6 15l6-6 6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <i class="edu-reel__hint-line"></i>
+          </div>
+        <div class="edu-reel__sticky">
+          <div class="edu-reel__side">
+            <div class="edu-reel__year-block">
+              <div class="edu-reel__tag" aria-hidden="true"><div class="edu-reel__tags">
+                <span>2021</span>
+                <span>2022</span>
+                <span>2025</span>
+                <span>2026</span>
+              </div></div>
+              <div class="edu-reel__diplomas" aria-live="polite">
+                <figure class="edu-reel__diploma is-active" data-edu-diploma="0">
+                  <img src="assets/img/diploma-rsreu.jpg" width="1024" height="740" alt="" loading="lazy" data-zoom data-i18n-alt="eduDiploma1Alt">
+                </figure>
+                <figure class="edu-reel__diploma" data-edu-diploma="1">
+                  <img data-lang-only="ru" src="assets/img/diploma-top-ru.jpg" width="1024" height="740" alt="" loading="lazy" data-zoom data-i18n-alt="eduDiploma2Alt">
+                  <img data-lang-only="en" src="assets/img/diploma-top-en.jpg" width="1024" height="740" alt="" loading="lazy" data-zoom data-i18n-alt="eduDiploma2Alt">
+                </figure>
+                <figure class="edu-reel__diploma" data-edu-diploma="2">
+                  <img src="assets/img/diploma-practicum.jpg" width="1024" height="740" alt="" loading="lazy" data-zoom data-i18n-alt="eduDiploma3Alt">
+                </figure>
+                <figure class="edu-reel__diploma" data-edu-diploma="3">
+                  <img src="assets/img/diploma-1c.jpg" width="1024" height="740" alt="" loading="lazy" data-zoom data-i18n-alt="eduDiploma4Alt">
+                </figure>
+              </div>
+            </div>
+            <div class="edu-reel__nav" aria-hidden="true">
+              <p class="mono edu-reel__idx"><b data-edu-idx>01</b> / 04</p>
+              <ol class="edu-reel__rail">
+                <li data-edu-node="0" class="is-on"></li>
+                <li data-edu-node="1"></li>
+                <li data-edu-node="2"></li>
+                <li data-edu-node="3"></li>
+              </ol>
+            </div>
+          </div>
+          <div class="edu-reel__stage" aria-live="polite">
+            <article class="edu-reel__item is-active" data-edu-item="0">
+              <p class="mono edu-reel__kicker">01</p>
+              <div class="job__brand">
+                <img class="job__logo job__logo--gerb" src="assets/img/logo-rsreu-gerb.png" width="72" height="72" alt="РГРТУ">
+                <div>
+                  <h3 data-i18n="edu1Title">Прикладная информатика</h3>
+                  <p class="mono job__meta" data-i18n="edu1Meta">РГРТУ · факультет вычислительной техники · бакалавр · 2021</p>
+                </div>
+              </div>
+              <ul class="edu-reel__chips">
+                <li data-i18n="edu1c1">Бакалавр</li>
+                <li data-i18n="edu1c2">Прикладная информатика</li>
+                <li data-i18n="edu1c3">Выч. техника</li>
+              </ul>
+              <p class="edu-reel__blurb" data-i18n="edu1Blurb">Фундамент: алгоритмы, архитектура ПО и инженерное мышление.</p>
+            </article>
+            <article class="edu-reel__item" data-edu-item="1">
+              <p class="mono edu-reel__kicker">02</p>
+              <div class="job__brand">
+                <img class="job__logo" src="assets/img/logo-top.png" width="72" height="72" alt="Компьютерная Академия TOP">
+                <div>
+                  <h3 data-i18n="edu2Title">Frontend</h3>
+                  <p class="mono job__meta" data-i18n="edu2Meta">Компьютерная Академия TOP · очное, 1 год · 2022</p>
+                </div>
+              </div>
+              <ul class="edu-reel__chips">
+                <li>HTML/CSS</li>
+                <li>JS</li>
+                <li data-i18n="edu2c3">React / Vue</li>
+              </ul>
+              <p class="edu-reel__blurb" data-i18n="edu2Blurb">Год очного фронтенда: от вёрстки и JavaScript до фреймворков — React, Vue и дальше.</p>
+            </article>
+            <article class="edu-reel__item" data-edu-item="2">
+              <p class="mono edu-reel__kicker">03</p>
+              <div class="job__brand">
+                <img class="job__logo" src="assets/img/logo-practicum.png" width="72" height="72" alt="Яндекс Практикум">
+                <div>
+                  <h3 data-i18n="edu3Title">Frontend React</h3>
+                  <p class="mono job__meta" data-i18n="edu3Meta">Яндекс Практикум · 2025</p>
+                </div>
+              </div>
+              <ul class="edu-reel__chips">
+                <li>Hook API</li>
+                <li>TypeScript</li>
+                <li>React Router</li>
+                <li data-i18n="edu3c4">Авторизация</li>
+                <li>Redux Toolkit</li>
+                <li>WebSocket</li>
+                <li>SPA</li>
+              </ul>
+              <p class="edu-reel__blurb" data-i18n="edu3Blurb">Повысил навыки React-разработки: от компонентов и хуков до продакшен-SPA с типизацией и realtime.</p>
+            </article>
+            <article class="edu-reel__item" data-edu-item="3">
+              <p class="mono edu-reel__kicker">04</p>
+              <div class="job__brand">
+                <img class="job__logo" src="assets/img/logo-1c.png" width="72" height="72" alt="1С">
+                <div>
+                  <h3 data-i18n="edu4Title">Программист 1С</h3>
+                  <p class="mono job__meta" data-i18n="edu4Meta">Центр профессионального обучения · курс · 2026</p>
+                </div>
+              </div>
+              <ul class="edu-reel__chips">
+                <li>1C</li>
+                <li>ERP</li>
+                <li data-i18n="edu4c3">Бизнес-логика</li>
+              </ul>
+              <p class="edu-reel__blurb" data-i18n="edu4Blurb">Освоил язык 1С: писал конфигурации, настраивал учёт и разбирал бизнес-процессы изнутри.</p>
+            </article>
+          </div>
+        </div>
+          <div class="edu-reel__hint edu-reel__hint--down is-on" data-edu-hint="down" aria-hidden="true">
+            <i class="edu-reel__hint-line"></i>
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true">
+              <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </div>
+        <div class="edu-reel__steps">
+          <div data-edu-step data-n="0"></div>
+          <div data-edu-step data-n="1"></div>
+          <div data-edu-step data-n="2"></div>
+          <div data-edu-step data-n="3"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Experience — career track -->
+  <section class="section" id="experience" aria-labelledby="exp-h">
+    <div class="grid">
+      <p class="mono label">// 03 · experience</p>
+      <div class="build__head">
+        <h2 id="exp-h" data-i18n="expH">Опыт</h2>
+        <p class="lead" data-i18n="expP">Три места: от инженерии к продуктовому фронтенду.</p>
+      </div>
+      <div class="exp-track" data-exp-track>
+        <aside class="exp-track__aside" aria-hidden="true">
+          <p class="mono exp-track__aside-label" data-i18n="expTrack">карьера</p>
+          <ol class="exp-track__nodes">
+            <li data-exp-node="0" class="is-on"><b>01</b><span data-i18n="job1Tag">CDO</span></li>
+            <li data-exp-node="1"><b>02</b><span data-i18n="job2Tag">SIB</span></li>
+            <li data-exp-node="2"><b>03</b><span data-i18n="job3Tag">RTK</span></li>
+          </ol>
+          <p class="mono exp-track__idx"><b data-exp-idx>01</b> / 03</p>
+        </aside>
+        <div class="exp-track__main">
+          <div class="exp-track__spine" aria-hidden="true"><i data-exp-fill></i></div>
+          <article class="exp-job is-current is-on" data-exp-job="0">
+            <div class="exp-job__dot" aria-hidden="true"></div>
+            <header class="exp-job__head">
+              <div class="job__brand">
+                <img class="job__logo" src="assets/img/logo-cdo.png" width="64" height="64" alt="CDO Global">
+                <div>
+                  <p class="mono exp-job__when"><span data-i18n="job1When">янв 2024 — сейчас</span> · <span data-i18n="remote">удалённо</span></p>
+                  <h3 data-i18n="job1Role">Frontend-разработчик</h3>
+                  <p class="mono job__meta" data-i18n="job1Co">CDO Global</p>
+                </div>
+              </div>
+              <span class="mono exp-job__badge" data-i18n="now">сейчас</span>
+            </header>
+            <ul class="exp-job__chips" aria-label="Stack">
+              <li>React</li>
+              <li>TypeScript</li>
+              <li>Moodle</li>
+              <li>FSD</li>
+            </ul>
+            <ul class="job__list">
+              <li data-i18n="job1a">React / TypeScript SPA и плагины Moodle LMS для корпоративных клиентов</li>
+              <li data-i18n="job1b">FSD, TanStack Query, Zustand / Redux Toolkit; WYSIWYG на Lexical + MathLive</li>
+              <li data-i18n="job1c">Realtime-аудио (WebSocket → Go ASR/TTS); точечно PHP на бэке Moodle-плагинов</li>
+              <li data-i18n="job1d">11+ плагинов в проде у 10+ клиентов; Jest / RTL, REST-контракты</li>
+            </ul>
+          </article>
+          <article class="exp-job" data-exp-job="1">
+            <div class="exp-job__dot" aria-hidden="true"></div>
+            <header class="exp-job__head">
+              <div class="job__brand">
+                <img class="job__logo" src="assets/img/logo-sibintek.png" width="64" height="64" alt="Сибинтек">
+                <div>
+                  <p class="mono exp-job__when" data-i18n="job2When">мес гггг — мес гггг</p>
+                  <h3 data-i18n="job2Role">Инженер</h3>
+                  <p class="mono job__meta" data-i18n="job2Co">Сибинтек</p>
+                </div>
+              </div>
+            </header>
+            <ul class="exp-job__chips" aria-label="Stack">
+              <li data-i18n="job2c1">Инженерия</li>
+              <li data-i18n="job2c2">Процессы</li>
+            </ul>
+            <ul class="job__list">
+              <li data-i18n="job2a">Инженерные задачи и сопровождение рабочих процессов</li>
+              <li data-i18n="job2b">Работа в корпоративной среде Сибинтек</li>
+            </ul>
+          </article>
+          <article class="exp-job" data-exp-job="2">
+            <div class="exp-job__dot" aria-hidden="true"></div>
+            <header class="exp-job__head">
+              <div class="job__brand">
+                <img class="job__logo" src="assets/img/logo-rostelecom.png" width="64" height="64" alt="Ростелеком">
+                <div>
+                  <p class="mono exp-job__when" data-i18n="job3When">мес гггг — мес гггг</p>
+                  <h3 data-i18n="job3Role">Инженер</h3>
+                  <p class="mono job__meta" data-i18n="job3Co">Ростелеком</p>
+                </div>
+              </div>
+            </header>
+            <ul class="exp-job__chips" aria-label="Stack">
+              <li data-i18n="job3c1">Инженерия</li>
+              <li data-i18n="job3c2">Телеком</li>
+            </ul>
+            <ul class="job__list">
+              <li data-i18n="job3a">Инженерные задачи и сопровождение рабочих процессов</li>
+              <li data-i18n="job3b">Работа в корпоративной среде Ростелеком</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Stack -->
+  <section class="section" id="stack" aria-labelledby="stack-h">
+    <div class="grid">
+      <p class="mono label">// 04 · stack</p>
+      <div class="build__head">
+        <h2 id="stack-h" data-i18n="stackH">Стек</h2>
+        <p class="lead" data-i18n="stackP">Языки и библиотеки, с которыми работаю каждый день.</p>
+      </div>
+      <ul class="logo-grid" aria-label="Stack">
+        <li><img src="assets/icons/react.svg" alt="" width="28" height="28"><span>React</span></li>
+        <li><img src="assets/icons/typescript.svg" alt="" width="28" height="28"><span>TypeScript</span></li>
+        <li><img src="assets/icons/javascript.svg" alt="" width="28" height="28"><span>JavaScript</span></li>
+        <li><img src="assets/icons/nextjs.svg" alt="" width="28" height="28"><span>Next.js</span></li>
+        <li><img src="assets/icons/html5.svg" alt="" width="28" height="28"><span>HTML</span></li>
+        <li><img src="assets/icons/css.svg" alt="" width="28" height="28"><span>CSS</span></li>
+        <li><img src="assets/icons/sass.svg" alt="" width="28" height="28"><span>Sass</span></li>
+        <li><img src="assets/icons/redux.svg" alt="" width="28" height="28"><span>Redux Toolkit</span></li>
+        <li><img src="assets/icons/vite.svg" alt="" width="28" height="28"><span>Vite</span></li>
+        <li><img src="assets/icons/jest.svg" alt="" width="28" height="28"><span>Jest / RTL</span></li>
+        <li><img src="assets/icons/nodejs.svg" alt="" width="28" height="28"><span>Node.js</span></li>
+        <li><img src="assets/icons/php.svg" alt="" width="28" height="28"><span>PHP</span></li>
+        <li><img src="assets/icons/moodle.svg" alt="" width="28" height="28"><span>Moodle LMS</span></li>
+        <li><img src="assets/icons/tilda.svg" alt="" width="28" height="28"><span>Tilda</span></li>
+        <li><img src="assets/icons/bitrix.svg" alt="" width="28" height="28"><span>Bitrix</span></li>
+        <li><img src="assets/icons/webpack.svg" alt="" width="28" height="28"><span>Webpack</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 4. Tools -->
+  <section class="section" id="tools" aria-labelledby="tools-h">
+    <div class="grid">
+      <p class="mono label">// 05 · tools</p>
+      <div class="build__head">
+        <h2 id="tools-h" data-i18n="toolsH">Инструменты</h2>
+        <p class="lead" data-i18n="toolsP">Чем пользуюсь в повседневной разработке.</p>
+      </div>
+      <ul class="logo-grid" aria-label="Tools">
+        <li><img src="assets/icons/git.svg" alt="" width="28" height="28"><span>Git</span></li>
+        <li><img src="assets/icons/gitlab.svg" alt="" width="28" height="28"><span>GitLab</span></li>
+        <li><img src="assets/icons/github.svg" alt="" width="28" height="28"><span>GitHub</span></li>
+        <li><img src="assets/icons/figma.svg" alt="" width="28" height="28"><span>Figma</span></li>
+        <li><img src="assets/icons/jira.svg" alt="" width="28" height="28"><span>Jira</span></li>
+        <li><img src="assets/icons/docker.svg" alt="" width="28" height="28"><span>Docker</span></li>
+        <li><img src="assets/icons/vscode.svg" alt="" width="28" height="28"><span>VS Code</span></li>
+        <li><img src="assets/icons/webstorm.svg" alt="" width="28" height="28"><span>WebStorm</span></li>
+        <li><img src="assets/icons/npm.svg" alt="" width="28" height="28"><span>npm</span></li>
+        <li><img src="assets/icons/postman.svg" alt="" width="28" height="28"><span>Postman</span></li>
+        <li><img src="assets/icons/youtrack.svg" alt="" width="28" height="28"><span>YouTrack</span></li>
+        <li><img src="assets/icons/telegram.svg" alt="" width="28" height="28"><span>Telegram</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5. Screens — project tabs + shot filmstrip -->
+  <section class="work" id="screens" aria-labelledby="work-h">
+    <div class="grid">
+      <p class="mono label">// 06 · screens</p>
+      <div class="build__head">
+        <h2 id="work-h" data-i18n="workH">Экраны</h2>
+        <p class="lead" data-i18n="workP">Скрины Moodle-плагинов и SPA из продакшена CDO Global.</p>
+      </div>
+      <div class="work-deck" data-work-deck tabindex="0">
+        <div class="work-deck__copy">
+          <div class="work-deck__top">
+            <p class="mono work-deck__idx"><b data-work-idx>01</b> / <span data-work-total>03</span></p>
+            <div class="work-deck__switch" role="group" data-i18n-aria="workSwitch" aria-label="Переключение экранов">
+              <button type="button" class="work-deck__arrow" data-work-prev aria-label="Назад" data-i18n-aria="workPrev">←</button>
+              <button type="button" class="work-deck__arrow" data-work-next aria-label="Вперёд" data-i18n-aria="workNext">→</button>
+            </div>
+          </div>
+          <div class="work-deck__panels" aria-live="polite">
+            <article class="work-deck__panel is-active" data-work-panel="0">
+              <h3 data-i18n="workStep1">Дизайнер презентаций</h3>
+              <p data-i18n="workBlurb1">Стили, структура и генерация слайдов в корпоративном LMS.</p>
+            </article>
+            <article class="work-deck__panel" data-work-panel="1">
+              <h3 data-i18n="workStep2">Конструктор ФОС</h3>
+              <p data-i18n="workBlurb2">ИИ-сборка фондов оценочных средств: параметры, задания, экспорт в Moodle.</p>
+            </article>
+            <article class="work-deck__panel" data-work-panel="2">
+              <h3 data-i18n="workStep3">Конструктор компетенций</h3>
+              <p data-i18n="workBlurb3">Программы, индикаторы и статистика — дерево компетенций в SPA.</p>
+            </article>
+            <article class="work-deck__panel" data-work-panel="3">
+              <h3 data-i18n="workStep4">Конструктор диалогов</h3>
+              <p data-i18n="workBlurb4">Сценарии устной оценки: вопросы, ветки и realtime-аудио в попытке.</p>
+            </article>
+          </div>
+          <ol class="work-deck__tabs" role="tablist" data-i18n-aria="workTabs" aria-label="Плагины">
+            <li role="presentation"><button type="button" role="tab" data-work-node="0" class="is-on" aria-selected="true"><span class="mono">01</span><span data-i18n="workStep1">Дизайнер презентаций</span></button></li>
+            <li role="presentation"><button type="button" role="tab" data-work-node="1" aria-selected="false"><span class="mono">02</span><span data-i18n="workStep2">Конструктор ФОС</span></button></li>
+            <li role="presentation"><button type="button" role="tab" data-work-node="2" aria-selected="false"><span class="mono">03</span><span data-i18n="workStep3">Конструктор компетенций</span></button></li>
+            <li role="presentation"><button type="button" role="tab" data-work-node="3" aria-selected="false"><span class="mono">04</span><span data-i18n="workStep4">Конструктор диалогов</span></button></li>
+          </ol>
+          <p class="mono work-deck__hint" data-i18n="workHint">Стрелки листают экраны проекта · клик — крупно</p>
+        </div>
+        <div class="work-deck__stage">
+          <div class="app-frame">
+            <div class="app-frame__bar" aria-hidden="true">
+              <i></i><i></i><i></i>
+              <span class="mono" data-work-frame data-i18n="workFrame">cdo · presentation</span>
+            </div>
+            <div class="work-deck__viewport" role="tabpanel">
+              <figure class="work-deck__shot is-active" data-work-project="0" data-work-shot="0">
+                <img src="assets/img/screens/presentation/01.jpg" width="1600" height="891" alt="" loading="eager" style="object-position:center top" data-zoom data-i18n-alt="workAlt1a">
+              </figure>
+              <figure class="work-deck__shot" data-work-project="0" data-work-shot="1">
+                <img src="assets/img/screens/presentation/02.jpg" width="1600" height="893" alt="" loading="lazy" style="object-position:center top" data-zoom data-i18n-alt="workAlt1b">
+              </figure>
+              <figure class="work-deck__shot" data-work-project="0" data-work-shot="2">
+                <img src="assets/img/screens/presentation/03.jpg" width="1600" height="712" alt="" loading="lazy" style="object-position:center top" data-zoom data-i18n-alt="workAlt1c">
+              </figure>
+              <figure class="work-deck__shot" data-work-project="1" data-work-shot="0">
+                <img src="assets/img/screens/fos/01.jpg" width="1280" height="684" alt="" loading="lazy" style="object-position:center top" data-zoom data-i18n-alt="workAlt2a">
+              </figure>
+              <figure class="work-deck__shot" data-work-project="1" data-work-shot="1">
+                <img src="assets/img/screens/fos/02.jpg" width="1280" height="749" alt="" loading="lazy" style="object-position:center top" data-zoom data-i18n-alt="workAlt2b">
+              </figure>
+              <figure class="work-deck__shot" data-work-project="1" data-work-shot="2">
+                <img src="assets/img/screens/fos/03.jpg" width="1280" height="690" alt="" loading="lazy" style="object-position:center top" data-zoom data-i18n-alt="workAlt2c">
+              </figure>
+              <figure class="work-deck__shot" data-work-project="2" data-work-shot="0">
+                <img src="assets/img/screens/competence/01.jpg" width="1600" height="938" alt="" loading="lazy" style="object-position:center top" data-zoom data-i18n-alt="workAlt3a">
+              </figure>
+              <figure class="work-deck__shot" data-work-project="2" data-work-shot="1">
+                <img src="assets/img/screens/competence/02.jpg" width="1600" height="924" alt="" loading="lazy" style="object-position:center top" data-zoom data-i18n-alt="workAlt3b">
+              </figure>
+              <figure class="work-deck__shot" data-work-project="2" data-work-shot="2">
+                <img src="assets/img/screens/competence/03.jpg" width="1600" height="936" alt="" loading="lazy" style="object-position:center top" data-zoom data-i18n-alt="workAlt3c">
+              </figure>
+              <figure class="work-deck__shot" data-work-project="3" data-work-shot="0">
+                <img src="assets/img/screens/chat/01.jpg" width="1600" height="801" alt="" loading="lazy" style="object-position:center top" data-zoom data-i18n-alt="workAlt4a">
+              </figure>
+              <figure class="work-deck__shot" data-work-project="3" data-work-shot="1">
+                <img src="assets/img/screens/chat/02.jpg" width="1600" height="802" alt="" loading="lazy" style="object-position:center top" data-zoom data-i18n-alt="workAlt4b">
+              </figure>
+              <figure class="work-deck__shot" data-work-project="3" data-work-shot="2">
+                <img src="assets/img/screens/chat/03.jpg" width="1600" height="803" alt="" loading="lazy" style="object-position:center top" data-zoom data-i18n-alt="workAlt4c">
+              </figure>
+            </div>
+            <div class="work-deck__film" data-work-film role="tablist" aria-label="Экраны проекта"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Contacts -->
+  <section class="contact" id="contact" aria-labelledby="contact-h">
+    <div class="grid">
+      <p class="mono label">// 07 · contact</p>
+      <div class="build__head">
+        <h2 id="contact-h" data-i18n="contactH">Контакты</h2>
+        <p class="lead" data-i18n="contactP">Пиши в почту или Telegram — отвечаю в тот же рабочий день.</p>
+      </div>
+      <div class="contact-board">
+        <div class="contact-board__side">
+          <p class="mono contact-board__status"><i></i> <span data-i18n="contactStatus">отвечаю в тот же рабочий день</span></p>
+          <div class="contact-cards">
+            <a class="contact-card" href="mailto:camber62@mail.ru">
+              <span class="mono contact-card__k" data-i18n="contactEmail">почта</span>
+              <b>camber62@mail.ru</b>
+              <span class="mono contact-card__go" data-i18n="contactMailGo">написать →</span>
+            </a>
+            <a class="contact-card" href="https://t.me/camber62" target="_blank" rel="noopener">
+              <span class="mono contact-card__k" data-i18n="contactTg">телеграм</span>
+              <b>@camber62</b>
+              <span class="mono contact-card__go" data-i18n="contactTgGo">открыть →</span>
+            </a>
+            <div class="contact-card contact-card--static">
+              <span class="mono contact-card__k" data-i18n="contactBase">база</span>
+              <b data-i18n="contactPlace">Рязань · удалённо</b>
+              <span class="mono contact-card__go" data-i18n="contactOpen">открыт к офферам</span>
+            </div>
+          </div>
+        </div>
+        <form class="composer" id="form" action="mailto:camber62@mail.ru" method="post" enctype="text/plain" aria-labelledby="form-h">
+          <div class="composer__head">
+            <p class="mono label">// form</p>
+            <h3 id="form-h" data-i18n="formH">Написать</h3>
+            <p data-i18n="formLead">Имя, контакты и компания — отвечу в тот же день.</p>
+          </div>
+          <label><span data-i18n="labelName">Ваше имя</span><input name="name" required autocomplete="name"></label>
+          <label><span data-i18n="labelEmail">Рабочий email</span><input name="email" type="email" required autocomplete="email"></label>
+          <label><span data-i18n="labelPhone">Телефон</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel"></label>
+          <label><span data-i18n="labelCompany">Компания</span><input name="company" autocomplete="organization"></label>
+          <button class="btn" type="submit" data-i18n="ctaEmail">Напишите мне на почту</button>
+          <p class="note" data-i18n="formNote">Откроет почтовый клиент с заполненными полями. Или пишите на camber62@mail.ru.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="grid foot__row">
+    <p>© 2026 <span data-i18n="brandName">Алексей Захаркин</span> · <span data-i18n="footerLede">Middle Frontend-разработчик · React · TypeScript · Moodle</span></p>
+    <p><a href="mailto:camber62@mail.ru">camber62@mail.ru</a> · <a href="https://t.me/camber62">@camber62</a></p>
+  </div>
+</footer>
+
+<p class="sr-live" data-lang-live aria-live="polite"></p>
+
+<div class="lightbox" data-lightbox hidden>
+  <button type="button" class="btn" data-lightbox-close data-i18n="lightboxClose">Закрыть</button>
+  <img alt="">
+</div>
+
+<script type="module" src="i18n.js?v=build59"></script>
+<script type="module" src="fx.js?v=build48"></script>
+</body>
+</html>

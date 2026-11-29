@@ -1,0 +1,1553 @@
+<!DOCTYPE html>
+<html lang="ru" >
+	<head>
+		<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+		<meta http-equiv="Content-Security-Policy" content="default-src 'self' *.rsreu.ru https: *.yandex.ru; img-src 'self' *.rsreu.ru top-fwz1.mail.ru data: w3.org/svg/2000; style-src 'self' 'unsafe-inline' *.rsreu.ru https: *.rsreu.ru; script-src 'self' *.rsreu.ru 'unsafe-inline' 'unsafe-eval' https: *.yandex.ru; frame-src *;">
+		<meta http-equiv="Access-Control-Allow-Origin" content="*">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		  <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+  <meta name="keywords" content="РГРТУ, Рязань, высшее образование, университет, радиоуниверситет" />
+  <meta name="description" content="Федеральное государственное бюджетное образовательное учреждение высшего образования «Рязанский государственный радиотехнический университет имени В.Ф. Уткина» (РГРТУ)" />
+  <meta name="generator" content="Joomla! - Open Source Content Management" />
+  <title>ФГБОУ ВО «Рязанский государственный радиотехнический университет им. В.Ф. Уткина»</title>
+  <link href="/favicon.ico" rel="shortcut icon" type="image/vnd.microsoft.icon" />
+  <link rel="stylesheet" href="/templates/rrtustyle/dist/styles.css?v=10" type="text/css" />
+  <link rel="stylesheet" href="/templates/rrtustyle/css/materialdesignicons.min.css" type="text/css" />
+  <link rel="stylesheet" href="/templates/rrtustyle/css/fresco/fresco.css" type="text/css" />
+  <link rel="stylesheet" href="/templates/rrtustyle/css/snow.css?v=3" type="text/css" />
+  <link rel="stylesheet" href="/media/mod_languages/css/template.css" type="text/css" />
+  <script src="/media/system/js/mootools-core.js" type="text/javascript"></script>
+  <script src="/media/system/js/core.js" type="text/javascript"></script>
+  <script src="/media/system/js/mootools-more.js" type="text/javascript"></script>
+  <script src="/components/com_jce/editor/libraries/js/jquery/jquery.min.js" type="text/javascript"></script>
+  <script src="/media/bootstrap/bootstrap.js" type="text/javascript"></script>
+  <script src="/templates/rrtustyle/js/masonry.pkgd.min.js" type="text/javascript"></script>
+  <script src="/templates/rrtustyle/js/fresco.js" type="text/javascript"></script>
+  <script src="/templates/rrtustyle/js/prof-slider-and-gshp.js?v=1" type="text/javascript"></script>
+  <script src="/templates/rrtustyle/js/special.js?v=1" type="text/javascript"></script>
+  <script src="/templates/rrtustyle/js/snow.js?v=2" type="text/javascript"></script>
+
+		<meta name="yandex-verification" content="d25448a5eedee8a5" />
+		<title>ФГБОУ ВО «Рязанский государственный радиотехнический университет им. В.Ф. Уткина»</title>
+		<link href="/favicon.ico" rel="icon" type="image/x-icon" />
+		<link rel="stylesheet" href="/media/mod_languages/css/template.css" type="text/css" />
+		<link rel="manifest" href="/templates/rrtustyle/images/pic/manifest.webmanifest">
+		<link rel="apple-touch-icon" href="/templates/rrtustyle/images/pic/apple-touch-icon.png" sizes="180x180">
+		<link rel="mask-icon" href="/templates/rrtustyle/images/pic/safari-pinned-tab.svg" color="#29334c">
+		<link rel="icon" href="/templates/rrtustyle/images/pic/icon.svg" type="image/svg+xml">
+		<link rel="icon" href="/favicon.ico" sizes="any">
+		<script type="application/ld+json">
+		    {
+			"@context":"https://schema.org",
+			"@type":"WebSite",
+			"name":"РГРТУ – Рязанский государственный радиотехнический университет им. Уткина",
+			"url":"https://rsreu.ru/"
+		    }
+		</script>
+		<meta property="og:site_name" content="РГРТУ – Рязанский государственный радиотехнический университет им. Уткина"/>
+				<meta property="og:image" content="https://rsreu.ru/templates/rrtustyle/images/pic/gerb_color_1200x1200.jpg"/>
+						<script>
+			document.addEventListener('DOMContentLoaded', function() {
+				// fix motools with bootstrap compatibility:
+				var bootstrapLoaded = true; // (typeof $().carousel === 'function');
+				var mootoolsLoaded = (typeof MooTools !== 'undefined');
+				if (bootstrapLoaded && mootoolsLoaded) {
+					Element.implement({
+						hide: function() {
+							return this;
+						},
+						show: function(v) {
+							return this;
+						},
+						slide: function(v) {
+							return this;
+						}
+					});
+				}
+
+				// fix masonry images height:
+				var newsContainerEl = document.getElementById('news-container');
+				if (newsContainerEl) {
+					Promise.all(
+						Array.from(newsContainerEl.querySelector('img'))
+							.filter( function(img) {
+								return !img.complete;
+							})
+							.map( function(img) {
+								return new Promise(function (resolve) {
+									img.onload = img.onerror = resolve;
+								});
+							})
+					).then( function() {
+						new Masonry(newsContainerEl, {percentPosition: true});
+						// в chrome (yandexBrowser) без дополнительного запуска по таймауту не работало
+						setTimeout( function() {
+							new Masonry(newsContainerEl, {percentPosition: true});
+							// msnry.layout();
+						}, 50);
+						setTimeout( function() {
+							new Masonry(newsContainerEl, {percentPosition: true});
+							// msnry.layout();
+						}, 300);
+					});
+				}
+			});
+			
+			// function for rsgallery:
+			function AddDomreadyEvent(fn) {
+				document.addEventListener('DOMContentLoaded', fn);
+			}
+
+			if (typeof Snow === 'function') {
+				AddDomreadyEvent( function() {
+					var el = document.getElementById('snow-container');
+					if (el) {
+						new Snow(el);
+					}
+				});
+			}
+
+			// temporary cache invalidation to update from old template:
+			// document.querySelector('script[src="/media/system/js/mootools-core.js"]').src += '?v=2';
+			// document.querySelector('script[src="/media/system/js/core.js"]').src += '?v=2';
+		</script>
+	</head>
+	<body >
+	<!-- Top.Mail.Ru counter -->
+	 <script type="text/javascript">
+		var _tmr = window._tmr || (window._tmr = []);
+		_tmr.push({id: "3591425", type: "pageView", start: (new Date()).getTime()});
+		(function (d, w, id) {
+		  if (d.getElementById(id)) return;
+		      var ts = d.createElement("script"); ts.type = "text/javascript"; ts.async = true; ts.id = id;
+		      ts.src = "https://top-fwz1.mail.ru/js/code.js";
+		      var f = function () {var s = d.getElementsByTagName("script")[0]; s.parentNode.insertBefore(ts, s);};
+		      if (w.opera == "[object Opera]") { d.addEventListener("DOMContentLoaded", f, false); } else { f(); }
+		      })(document, window, "tmr-code");
+	 </script>
+		<noscript><div><img src="https://top-fwz1.mail.ru/counter?id=3591425;js=na" style="position:absolute;left:-9999px;" alt="Top.Mail.Ru" /></div></noscript>
+		<!-- /Top.Mail.Ru counter -->
+		<nav class="panel-header py-2 bg-light d-none d-md-block"><!-- border-bottom -->
+			<div class="container d-flex flex-wrap">
+				<ul class="nav me-auto panel-header-social" aria-hidden="true">
+					<li class="nav-item"><a href="https://vk.com/rgrty" target="_blank" class="nav-link px-2"><svg class="social_icons_d" width="20px" height="20px">
+						<use href="#vk" xlink:href="#vk" />
+					</svg></a></li>
+					<li class="nav-item"><a href="https://ok.ru/group/62279902298231" target="_blank" class="nav-link px-2">
+							<svg class="social_icons_d" height="20px" width="20px">
+					    	<use href="#ok" xlink:href="#ok" />
+					</svg></a></li>
+					<li class="nav-item"><a href="https://www.youtube.com/user/myRSREUniversity/" target="_blank" class="nav-link px-2"><svg class="social_icons_d" height="20px" width="30px">
+						<use href="#youtube" xlink:href="#youtube" />
+					</svg></a></li>
+					<li class="nav-item"><a href="https://t.me/rgrtu" target="_blank" class="nav-link px-2"><svg class="social_icons_d" width="20px" height="20px">
+						<use href="#telegram" xlink:href="#telegram" />
+					</svg></a></li>
+					<li class="nav-item"><a href="https://rutube.ru/channel/25514015/" class="nav-link px-2" target="_blank"><svg class="social_icons_d" width="31px" height="27px" style="margin-top: -8px; margin-right: -5px">
+						<use href="#rutube2" xlink:href="#rutube2" />
+					</svg></a></li>
+					<li class="nav-item"><a href="https://zen.yandex.ru/rgrtu" class="nav-link px-2" target="_blank"><svg class="social_icons_d" width="20px" height="20px">
+						<use href="#dzen" xlink:href="#dzen" />
+					</svg></a></li>
+					<li class="nav-item">
+								<a href="https://max.ru/id6230000655_biz" target="_blank" class="nav-link px-2">
+									<svg class="social_icons_d" width="20px" height="20px">
+										<use href="#max" xlink:href="#max" />
+									</svg>
+								</a>
+					</li>
+				</ul>
+				<ul class="nav me-auto align-items-center fs-6 panel-special" aria-hidden="true">
+					<li class="nav-item">
+						<span class="align-middle">Шрифт</span><!--
+						--><button class="btn btn-link ms-2 py-0 px-2 text-decoration-none" aria-checked="true" style="height: 2rem; line-height: 1rem;" data-set-font-size="small" aria-label="Мелкий">A</button><!--
+						--><button class="btn btn-link ms-2 fs-5 py-0 px-2 text-decoration-none"  style="height: 2rem; line-height: 1rem;" data-set-font-size="medium" aria-label="Средний">A</button><!--
+						--><button class="btn btn-link ms-2 fs-4 py-0 px-2 text-decoration-none"  style="height: 2rem; line-height: 1rem;" data-set-font-size="large" aria-label="Большой">A</button>
+					</li>
+					<li class="nav-item">
+						<span class="align-middle">Цвет</span><!--
+						--><button class="btn btn-light ms-2 py-0 px-2 text-decoration-none" aria-checked="true" style="height: 2rem; line-height: 1rem;" data-set-color="white" aria-label="Белый">Ц</button><!--
+						--><button class="btn btn-dark ms-2 py-0 px-2 text-decoration-none"  style="height: 2rem; line-height: 1rem;" data-set-color="black" aria-label="Черный">Ц</button><!--
+						--><button class="btn btn-primary ms-2 py-0 px-2 text-decoration-none"  style="height: 2rem; line-height: 1rem;" data-set-color="blue" aria-label="Синий">Ц</button>
+					</li>
+				</ul>
+				<ul class="nav align-items-center fs-6 panel-header-menu d-none d-lg-flex">
+											
+						<li class="nav-item px-2 py-2 lang-active" aria-checked="true" dir="ltr">
+			<a href="/" title="Русский" class="text-decoration-none">
+							Рус						</a>
+			</li>
+								<li class="nav-item px-2 py-2 "  dir="ltr">
+			<a href="/en/" title="English" class="text-decoration-none">
+							Eng						</a>
+			</li>
+			
+
+										
+					<li class="px-2"></li>
+										<li class="nav-item"><a href="/tel" title="Телефоны" class="btn-phones nav-link px-2 fs-5"><i class="bi bi-telephone"></i></a></li>
+					<li class="nav-item"><a href="/component/search/" title="Поиск" class="btn-search nav-link px-2 fs-5"><i class="bi bi-search"></i></a></li>
+					<li class="nav-item"><a href="javascript:void(0);" itemprop="copy"  onclick="toggleSpecial()" title="Версия для слабовидящих" class="nav-link px-2 button-toggle-special" rel="noindex nofollow">
+												<svg width="42" height="42" style="margin-top: -6px; margin-bottom: -6px;"><use xlink:href="#eye"></use></svg>
+					</a></li>
+				</ul>
+			</div>
+		</nav>
+
+
+				<header class="py-3 border-bottom">
+			<nav class="navbar navbar-expand-lg" aria-label="Главное меню">
+				<div class="container">
+					<a class="navbar-brand" href="/" style="color: #1a2a5a">
+						<svg height="50" width="186">
+							<use xlink:href="/templates/rrtustyle/images/pic/logo_text.svg#logo" href="/templates/rrtustyle/images/pic/logo_text.svg#logo">
+						</svg>
+											</a>
+					<button class="navbar-toggler border-0 me-sm-0" style="margin-right: 0.8rem" data-bs-toggle="offcanvas" data-bs-target="#MainMenu" type="button">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+					<div class="collapse navbar-collapse">
+													<ul class="menu navbar-nav ms-lg-auto mb-2 mb-lg-0"  >
+			<li class="nav-item dropdown item-1338">
+							<a class="nav-link fw-bold dropdown-toggle" href="/vuz" aria-expanded="">О РГРТУ</a>
+				<ul class="dropdown-menu border-1" aria-hidden="true">
+											<li class=" item-843">
+							<a class="dropdown-item" href="/vuz/leaders/rektor" >Руководство</a>
+						</li>
+											<li class=" item-3322">
+							<a class="dropdown-item" href="/sveden" >Сведения об образовательной организации</a>
+						</li>
+											<li class=" item-3264">
+							<a class="dropdown-item" href="/vuz/info" >Общая информация</a>
+						</li>
+											<li class=" item-1058">
+							<a class="dropdown-item" href="/vuz/requisites" >Реквизиты РГРТУ</a>
+						</li>
+											<li class=" item-913">
+							<a class="dropdown-item" href="/vuz/structure" >Структура университета</a>
+						</li>
+											<li class=" item-344">
+							<a class="dropdown-item" href="/faculties" >Факультеты и кафедры</a>
+						</li>
+											<li class=" item-1315">
+							<a class="dropdown-item" href="/vuz/edu" >Образовательная деятельность</a>
+						</li>
+											<li class=" item-692">
+							<a class="dropdown-item" href="/vuz/nauka" >Научная деятельность</a>
+						</li>
+											<li class=" item-1320">
+							<a class="dropdown-item" href="/vuz/structure/menu-733" >Международная деятельность</a>
+						</li>
+											<li class=" item-1321">
+							<a class="dropdown-item" href="/vuz/vr" >Воспитательная работа</a>
+						</li>
+											<li class=" item-1308">
+							<a class="dropdown-item" href="/vuz/ahr" >Административно-хозяйственная деятельность</a>
+						</li>
+											<li class=" item-3791">
+							<a class="dropdown-item" href="/vuz/npr" >Национальные проекты России</a>
+						</li>
+											<li class=" item-1494">
+							<a class="dropdown-item" href="/vuz/docs" >Официальные документы</a>
+						</li>
+											<li class=" item-2751">
+							<a class="dropdown-item" href="/vuz/q-a" >Вопросы и ответы</a>
+						</li>
+									</ul>
+					</li>
+			<li class="nav-item dropdown item-3565">
+							<a class="nav-link fw-bold dropdown-toggle" href="/abitur" aria-expanded="">Поступающим</a>
+				<ul class="dropdown-menu border-1" aria-hidden="true">
+											<li class=" item-3572">
+							<a class="dropdown-item" href="/abitur/bachelor" >Бакалавриат и специалитет</a>
+						</li>
+											<li class=" item-3566">
+							<a class="dropdown-item" href="/abitur/info" >Информация приёмной комиссии</a>
+						</li>
+											<li class=" item-3581">
+							<a class="dropdown-item" href="/abitur/magistr" >Магистратура</a>
+						</li>
+											<li class=" item-3589">
+							<a class="dropdown-item" href="/abitur/aspirant" >Аспирантура</a>
+						</li>
+											<li class=" item-3605">
+							<a class="dropdown-item" href="/abitur/o-tselevom-obuchenii" >О целевом обучении</a>
+						</li>
+											<li class=" item-3606">
+							<a class="dropdown-item" href="/abitur/perevod-iz-drugikh-vuzov" >Перевод из других вузов</a>
+						</li>
+											<li class=" item-3607">
+							<a class="dropdown-item" href="/abitur/stoimost-obucheniya" >Стоимость обучения </a>
+						</li>
+											<li class=" item-3608">
+							<a class="dropdown-item" href="/abitur/informatsiya-dlya-lits-s-ovz" >Информация для лиц с ОВЗ</a>
+						</li>
+											<li class=" item-3609">
+							<a class="dropdown-item" href="/abitur/priem-inostrannykh-grazhdan" >Приём иностранных граждан</a>
+						</li>
+											<li class=" item-3610">
+							<a class="dropdown-item" href="/abitur/itogi-nabora-proshlykh-let" >Итоги набора прошлых лет</a>
+						</li>
+											<li class=" item-3611">
+							<a class="dropdown-item" href="/abitur/voprosy-i-otvety" >Вопросы и ответы</a>
+						</li>
+											<li class=" item-3858">
+							<a class="dropdown-item" href="/abitur/prikazy-o-zachislenii" >Приказы о зачислении</a>
+						</li>
+											<li class=" item-3612">
+							<a class="dropdown-item" href="/vuz/structure/ido/podgotovitelnye-kursy" >Довузовская подготовка</a>
+						</li>
+											<li class=" item-3618">
+							<a class="dropdown-item" href="/abitur/obshchezhitiya" >Общежития</a>
+						</li>
+											<li class=" item-3597">
+							<a class="dropdown-item" href="/abitur/srednee-professionalnoe-obrazovanie" >Среднее профессиональное образование</a>
+						</li>
+									</ul>
+					</li>
+			<li class="nav-item dropdown item-780">
+							<a class="nav-link fw-bold dropdown-toggle" href="/studentu" aria-expanded="">Студенту</a>
+				<ul class="dropdown-menu border-1" aria-hidden="true">
+											<li class=" item-787">
+							<a class="dropdown-item" href="/studentu/info" >Информация для студентов</a>
+						</li>
+											<li class=" item-3235">
+							<a class="dropdown-item" href="/vuz/edu/inklyuzivnoe-obrazovanie" >Информация для лиц с ОВЗ и инвалидностью</a>
+						</li>
+											<li class=" item-3212">
+							<a class="dropdown-item" href="/studentu/raspisanie-zanyatij" >Расписание занятий, зачётов и экзаменов</a>
+						</li>
+											<li class=" item-1759">
+							<a class="dropdown-item" href="/sveden/paid-edu" >Стоимость обучения</a>
+						</li>
+											<li class=" item-1430">
+							<a class="dropdown-item" href="/studentu/bankovskie-rekvizity-dlya-oplaty-obucheniya" >Банковские реквизиты для оплаты обучения</a>
+						</li>
+											<li class=" item-3346">
+							<a class="dropdown-item" href="/sveden/vacant" >Вакантные места</a>
+						</li>
+											<li class=" item-3989">
+							<a class="dropdown-item" href="/abitur/perevod-iz-drugikh-vuzov" >Перевод из других вузов</a>
+						</li>
+											<li class=" item-3783">
+							<a class="dropdown-item" href="/studentu/praktika-mag" >Практика </a>
+						</li>
+											<li class=" item-937">
+							<a class="dropdown-item" href="/studentu/docs" >Нормативные документы</a>
+						</li>
+											<li class=" item-782">
+							<a class="dropdown-item" href="/studentu/dopolnitelnye-obrazovatelnye-programmy" >Дополнительные образовательные программы</a>
+						</li>
+											<li class=" item-784">
+							<a class="dropdown-item" href="/studentu/profcom" >Профком студентов</a>
+						</li>
+											<li class=" item-786">
+							<a class="dropdown-item" href="/vuz/structure/biblioteka" >Научная библиотека</a>
+						</li>
+											<li class=" item-1325">
+							<a class="dropdown-item" href="/studentu/dobrovolcheskie-otryady" >Студенческое самоуправление</a>
+						</li>
+											<li class=" item-1661">
+							<a class="dropdown-item" href="/studentu/menu-1661" >Студенческий отряд охраны правопорядка</a>
+						</li>
+											<li class=" item-1500">
+							<a class="dropdown-item" href="/studentu/voinskij-uchet-i-otsrochka-ot-prizyva-v-vs" >Воинский учёт и отсрочка от призыва в ВС</a>
+						</li>
+											<li class=" item-3957">
+							<a class="dropdown-item" href="/studentu/trudoustrojstvo" >Трудоустройство</a>
+						</li>
+											<li class=" item-2753">
+							<a class="dropdown-item" href="/studentu/voprosy-i-otvety" >Вопросы и ответы</a>
+						</li>
+											<li class=" item-3982">
+							<a class="dropdown-item" href="/studentu/akseleratsionnaya-programma-moj-startap" >Акселерационная программа «Мой стартап»</a>
+						</li>
+											<li class=" item-3775">
+							<a class="dropdown-item" href="/studentu/anketa-kachestvo-obrazovatelnykh-uslug" >Анкета: качество образовательных услуг</a>
+						</li>
+											<li class=" item-4020">
+							<a class="dropdown-item" href="/studentu/informatsiya-dlya-uchastnikov-mso" >Информация для участников МСО</a>
+						</li>
+									</ul>
+					</li>
+			<li class="nav-item dropdown item-897">
+							<a class="nav-link fw-bold dropdown-toggle" href="/post-graduate" aria-expanded="">Аспиранту</a>
+				<ul class="dropdown-menu border-1" aria-hidden="true">
+											<li class=" item-1306">
+							<a class="dropdown-item" href="/post-graduate/information" >Объявления</a>
+						</li>
+											<li class=" item-3805">
+							<a class="dropdown-item" href="/post-graduate/otdel-aspiranturi" >Отдел аспирантуры</a>
+						</li>
+											<li class=" item-3529">
+							<a class="dropdown-item" href="/post-graduate/sekretaryam-gek" >Секретарям ГЭК</a>
+						</li>
+											<li class=" item-3073">
+							<a class="dropdown-item" href="/post-graduate/napravleniya-podgotovki" >Направления подготовки</a>
+						</li>
+											<li class=" item-3082">
+							<a class="dropdown-item" href="/post-graduate/dokumenty" >Документы</a>
+						</li>
+											<li class=" item-3074">
+							<a class="dropdown-item" href="/post-graduate/raspisanie-zanyatij" >Расписание занятий</a>
+						</li>
+											<li class=" item-3075">
+							<a class="dropdown-item" href="/post-graduate/raspisanie-zachetov-i-ekzamenov" >Расписание зачетов и экзаменов</a>
+						</li>
+											<li class=" item-818">
+							<a class="dropdown-item" href="/post-graduate/diss-sovety" >Диссертационные советы</a>
+						</li>
+											<li class=" item-2957">
+							<a class="dropdown-item" href="/post-graduate/dissertatsii" >Диссертации</a>
+						</li>
+											<li class=" item-842">
+							<a class="dropdown-item" href="/post-graduate/zashchita" >Защиты диссертаций</a>
+						</li>
+											<li class=" item-3777">
+							<a class="dropdown-item" href="/post-graduate/anketa-kachestvo-obrazovatelnykh-uslug" >Анкета: качество образовательных услуг</a>
+						</li>
+									</ul>
+					</li>
+			<li class="nav-item dropdown item-1327">
+							<a class="nav-link fw-bold dropdown-toggle" href="/sotrudniku" aria-expanded="">Сотруднику</a>
+				<ul class="dropdown-menu border-1" aria-hidden="true">
+											<li class=" item-1326">
+							<a class="dropdown-item" href="/sotrudniku/info" >Информация для сотрудников</a>
+						</li>
+											<li class=" item-1328">
+							<a class="dropdown-item" href="/sotrudniku/dokumenty-prikazy" >Документы, приказы</a>
+						</li>
+											<li class=" item-3756">
+							<a class="dropdown-item" href="/sotrudniku/ob-yavleniya-o-konkursnom-otbore" >Объявления о выборах, конкурсе</a>
+						</li>
+											<li class=" item-3425">
+							<a class="dropdown-item" href="/sotrudniku/akkreditatsiya" >Аккредитация</a>
+						</li>
+											<li class=" item-1438">
+							<a class="dropdown-item" href="/sotrudniku/profsoiuz-rabotnikov" >Профсоюз работников</a>
+						</li>
+											<li class=" item-3620">
+							<a class="dropdown-item" href="http://dblib.rsreu.ru" >Личный кабинет преподавателя</a>
+						</li>
+											<li class=" item-1473">
+							<a class="dropdown-item" href="/sotrudniku/informatsionnye-resursy-rgrtu" >Информационные ресурсы РГРТУ</a>
+						</li>
+											<li class=" item-3801">
+							<a class="dropdown-item" href="/sotrudniku/rossijskoe-po" >Отечественное ПО</a>
+						</li>
+											<li class=" item-1368">
+							<a class="dropdown-item" href="/sotrudniku/svobodnoe-po" >Свободное ПО</a>
+						</li>
+											<li class=" item-1335">
+							<a class="dropdown-item" href="/vuz/structure/otdel-okhrany-truda-i-chrezvychajnykh-situatsij" >Охрана труда и действия в ЧС</a>
+						</li>
+											<li class=" item-3771">
+							<a class="dropdown-item" href="/studentu/praktika-mag" >Практика</a>
+						</li>
+											<li class=" item-3681">
+							<a class="dropdown-item" href="/sotrudniku/covid-19" >Профилактика COVID-19</a>
+						</li>
+											<li class=" item-3839">
+							<a class="dropdown-item" href="/sotrudniku/monitoring" >Мониторинг</a>
+						</li>
+											<li class=" item-3843">
+							<a class="dropdown-item" href="https://new-mail.rsreu.ru" target="_blank" >Электронная почта</a>
+						</li>
+											<li class=" item-4021">
+							<a class="dropdown-item" href="/sotrudniku/anketa-kachestvo-obrazovatelnykh-uslug" >Анкета: качество образовательных услуг</a>
+						</li>
+									</ul>
+					</li>
+	</ul>
+											</div>
+				</div>
+			</nav>
+			<div class="offcanvas offcanvas-end" tabindex="-1" id="MainMenu" aria-labelledby="Главное меню сайта">
+				<div class="offcanvas-header text-bg-dark-blue pt-3">
+					<div class="offcanvas-title">
+						<svg height="50" width="186">
+							<use xlink:href="/templates/rrtustyle/images/pic/logo_text.svg#logo" href="/templates/rrtustyle/images/pic/logo_text.svg#logo">
+						</svg>
+											</div>
+					<button type="button" class="btn-close btn-close-white" style="margin-right: 10px;" data-bs-dismiss="offcanvas" aria-label="Закрыть"></button>
+				</div>
+				<div class="offcanvas-body d-flex flex-column overflow-y-scroll">
+					<!-- меню главное с ul masonry-->
+											<form class="d-flex w-100 " role="search" action="/" method="post">
+	<div class="flex-fill">
+		<input class="form-control w-100" placeholder="Поиск..." name="searchword" type="text" value="">
+	</div>
+	<div>
+		<button class="btn fs-5 lh-sm" style="width: 56px; padding-left: 18px;" type="submit"><i class="bi bi-search"></i><!-- img src="/images/pic/magnify.svg" alt="Поиск" title="Поиск" height="25px" /--></button>
+	</div>
+	<input type="hidden" name="task" value="search" />
+	<input type="hidden" name="option" value="com_search" />
+	<input type="hidden" name="Itemid" value="333" />
+</form><div class="flex-fill">
+	<ul class="menu row row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-5 list-unstyled py-3"  data-masonry='{"percentPosition": true }'>
+	    			<li class="col py-3  item-1338">
+			    					<h3 class="fw-bold pb-2"><a class="text-decoration-none" href="/vuz">О РГРТУ</a></h3>
+					<ul class="list-unstyled">
+													<li class="pb-3  item-843">
+								<a class="text-decoration-none " href="/vuz/leaders/rektor">Руководство</a>
+							</li>
+													<li class="pb-3  item-3322">
+								<a class="text-decoration-none " href="/sveden">Сведения об образовательной организации</a>
+							</li>
+													<li class="pb-3  item-3264">
+								<a class="text-decoration-none " href="/vuz/info">Общая информация</a>
+							</li>
+													<li class="pb-3  item-1058">
+								<a class="text-decoration-none " href="/vuz/requisites">Реквизиты РГРТУ</a>
+							</li>
+													<li class="pb-3  item-913">
+								<a class="text-decoration-none " href="/vuz/structure">Структура университета</a>
+							</li>
+													<li class="pb-3  item-344">
+								<a class="text-decoration-none " href="/faculties">Факультеты и кафедры</a>
+							</li>
+													<li class="pb-3  item-1315">
+								<a class="text-decoration-none " href="/vuz/edu">Образовательная деятельность</a>
+							</li>
+													<li class="pb-3  item-692">
+								<a class="text-decoration-none " href="/vuz/nauka">Научная деятельность</a>
+							</li>
+													<li class="pb-3  item-1320">
+								<a class="text-decoration-none " href="/vuz/structure/menu-733">Международная деятельность</a>
+							</li>
+													<li class="pb-3  item-1321">
+								<a class="text-decoration-none " href="/vuz/vr">Воспитательная работа</a>
+							</li>
+													<li class="pb-3  item-1308">
+								<a class="text-decoration-none " href="/vuz/ahr">Административно-хозяйственная деятельность</a>
+							</li>
+													<li class="pb-3  item-3791">
+								<a class="text-decoration-none " href="/vuz/npr">Национальные проекты России</a>
+							</li>
+													<li class="pb-3  item-1494">
+								<a class="text-decoration-none " href="/vuz/docs">Официальные документы</a>
+							</li>
+													<li class="pb-3  item-2751">
+								<a class="text-decoration-none " href="/vuz/q-a">Вопросы и ответы</a>
+							</li>
+											</ul>
+			    					<li class="col py-3  item-3565">
+			    					<h3 class="fw-bold pb-2"><a class="text-decoration-none" href="/abitur">Поступающим</a></h3>
+					<ul class="list-unstyled">
+													<li class="pb-3  item-3572">
+								<a class="text-decoration-none " href="/abitur/bachelor">Бакалавриат и специалитет</a>
+							</li>
+													<li class="pb-3  item-3566">
+								<a class="text-decoration-none " href="/abitur/info">Информация приёмной комиссии</a>
+							</li>
+													<li class="pb-3  item-3581">
+								<a class="text-decoration-none " href="/abitur/magistr">Магистратура</a>
+							</li>
+													<li class="pb-3  item-3589">
+								<a class="text-decoration-none " href="/abitur/aspirant">Аспирантура</a>
+							</li>
+													<li class="pb-3  item-3605">
+								<a class="text-decoration-none " href="/abitur/o-tselevom-obuchenii">О целевом обучении</a>
+							</li>
+													<li class="pb-3  item-3606">
+								<a class="text-decoration-none " href="/abitur/perevod-iz-drugikh-vuzov">Перевод из других вузов</a>
+							</li>
+													<li class="pb-3  item-3607">
+								<a class="text-decoration-none " href="/abitur/stoimost-obucheniya">Стоимость обучения </a>
+							</li>
+													<li class="pb-3  item-3608">
+								<a class="text-decoration-none " href="/abitur/informatsiya-dlya-lits-s-ovz">Информация для лиц с ОВЗ</a>
+							</li>
+													<li class="pb-3  item-3609">
+								<a class="text-decoration-none " href="/abitur/priem-inostrannykh-grazhdan">Приём иностранных граждан</a>
+							</li>
+													<li class="pb-3  item-3610">
+								<a class="text-decoration-none " href="/abitur/itogi-nabora-proshlykh-let">Итоги набора прошлых лет</a>
+							</li>
+													<li class="pb-3  item-3611">
+								<a class="text-decoration-none " href="/abitur/voprosy-i-otvety">Вопросы и ответы</a>
+							</li>
+													<li class="pb-3  item-3858">
+								<a class="text-decoration-none " href="/abitur/prikazy-o-zachislenii">Приказы о зачислении</a>
+							</li>
+													<li class="pb-3  item-3612">
+								<a class="text-decoration-none " href="/vuz/structure/ido/podgotovitelnye-kursy">Довузовская подготовка</a>
+							</li>
+													<li class="pb-3  item-3618">
+								<a class="text-decoration-none " href="/abitur/obshchezhitiya">Общежития</a>
+							</li>
+													<li class="pb-3  item-3597">
+								<a class="text-decoration-none " href="/abitur/srednee-professionalnoe-obrazovanie">Среднее профессиональное образование</a>
+							</li>
+											</ul>
+			    					<li class="col py-3  item-780">
+			    					<h3 class="fw-bold pb-2"><a class="text-decoration-none" href="/studentu">Студенту</a></h3>
+					<ul class="list-unstyled">
+													<li class="pb-3  item-787">
+								<a class="text-decoration-none " href="/studentu/info">Информация для студентов</a>
+							</li>
+													<li class="pb-3  item-3235">
+								<a class="text-decoration-none " href="/vuz/edu/inklyuzivnoe-obrazovanie">Информация для лиц с ОВЗ и инвалидностью</a>
+							</li>
+													<li class="pb-3  item-3212">
+								<a class="text-decoration-none " href="/studentu/raspisanie-zanyatij">Расписание занятий, зачётов и экзаменов</a>
+							</li>
+													<li class="pb-3  item-1759">
+								<a class="text-decoration-none " href="/sveden/paid-edu">Стоимость обучения</a>
+							</li>
+													<li class="pb-3  item-1430">
+								<a class="text-decoration-none " href="/studentu/bankovskie-rekvizity-dlya-oplaty-obucheniya">Банковские реквизиты для оплаты обучения</a>
+							</li>
+													<li class="pb-3  item-3346">
+								<a class="text-decoration-none " href="/sveden/vacant">Вакантные места</a>
+							</li>
+													<li class="pb-3  item-3989">
+								<a class="text-decoration-none " href="/abitur/perevod-iz-drugikh-vuzov">Перевод из других вузов</a>
+							</li>
+													<li class="pb-3  item-3783">
+								<a class="text-decoration-none " href="/studentu/praktika-mag">Практика </a>
+							</li>
+													<li class="pb-3  item-937">
+								<a class="text-decoration-none " href="/studentu/docs">Нормативные документы</a>
+							</li>
+													<li class="pb-3  item-782">
+								<a class="text-decoration-none " href="/studentu/dopolnitelnye-obrazovatelnye-programmy">Дополнительные образовательные программы</a>
+							</li>
+													<li class="pb-3  item-784">
+								<a class="text-decoration-none " href="/studentu/profcom">Профком студентов</a>
+							</li>
+													<li class="pb-3  item-786">
+								<a class="text-decoration-none " href="/vuz/structure/biblioteka">Научная библиотека</a>
+							</li>
+													<li class="pb-3  item-1325">
+								<a class="text-decoration-none " href="/studentu/dobrovolcheskie-otryady">Студенческое самоуправление</a>
+							</li>
+													<li class="pb-3  item-1661">
+								<a class="text-decoration-none " href="/studentu/menu-1661">Студенческий отряд охраны правопорядка</a>
+							</li>
+													<li class="pb-3  item-1500">
+								<a class="text-decoration-none " href="/studentu/voinskij-uchet-i-otsrochka-ot-prizyva-v-vs">Воинский учёт и отсрочка от призыва в ВС</a>
+							</li>
+													<li class="pb-3  item-3957">
+								<a class="text-decoration-none " href="/studentu/trudoustrojstvo">Трудоустройство</a>
+							</li>
+													<li class="pb-3  item-2753">
+								<a class="text-decoration-none " href="/studentu/voprosy-i-otvety">Вопросы и ответы</a>
+							</li>
+													<li class="pb-3  item-3982">
+								<a class="text-decoration-none " href="/studentu/akseleratsionnaya-programma-moj-startap">Акселерационная программа «Мой стартап»</a>
+							</li>
+													<li class="pb-3  item-3775">
+								<a class="text-decoration-none " href="/studentu/anketa-kachestvo-obrazovatelnykh-uslug">Анкета: качество образовательных услуг</a>
+							</li>
+													<li class="pb-3  item-4020">
+								<a class="text-decoration-none " href="/studentu/informatsiya-dlya-uchastnikov-mso">Информация для участников МСО</a>
+							</li>
+											</ul>
+			    					<li class="col py-3  item-897">
+			    					<h3 class="fw-bold pb-2"><a class="text-decoration-none" href="/post-graduate">Аспиранту</a></h3>
+					<ul class="list-unstyled">
+													<li class="pb-3  item-1306">
+								<a class="text-decoration-none " href="/post-graduate/information">Объявления</a>
+							</li>
+													<li class="pb-3  item-3805">
+								<a class="text-decoration-none " href="/post-graduate/otdel-aspiranturi">Отдел аспирантуры</a>
+							</li>
+													<li class="pb-3  item-3529">
+								<a class="text-decoration-none " href="/post-graduate/sekretaryam-gek">Секретарям ГЭК</a>
+							</li>
+													<li class="pb-3  item-3073">
+								<a class="text-decoration-none " href="/post-graduate/napravleniya-podgotovki">Направления подготовки</a>
+							</li>
+													<li class="pb-3  item-3082">
+								<a class="text-decoration-none " href="/post-graduate/dokumenty">Документы</a>
+							</li>
+													<li class="pb-3  item-3074">
+								<a class="text-decoration-none " href="/post-graduate/raspisanie-zanyatij">Расписание занятий</a>
+							</li>
+													<li class="pb-3  item-3075">
+								<a class="text-decoration-none " href="/post-graduate/raspisanie-zachetov-i-ekzamenov">Расписание зачетов и экзаменов</a>
+							</li>
+													<li class="pb-3  item-818">
+								<a class="text-decoration-none " href="/post-graduate/diss-sovety">Диссертационные советы</a>
+							</li>
+													<li class="pb-3  item-2957">
+								<a class="text-decoration-none " href="/post-graduate/dissertatsii">Диссертации</a>
+							</li>
+													<li class="pb-3  item-842">
+								<a class="text-decoration-none " href="/post-graduate/zashchita">Защиты диссертаций</a>
+							</li>
+													<li class="pb-3  item-3777">
+								<a class="text-decoration-none " href="/post-graduate/anketa-kachestvo-obrazovatelnykh-uslug">Анкета: качество образовательных услуг</a>
+							</li>
+											</ul>
+			    					<li class="col py-3  item-1327">
+			    					<h3 class="fw-bold pb-2"><a class="text-decoration-none" href="/sotrudniku">Сотруднику</a></h3>
+					<ul class="list-unstyled">
+													<li class="pb-3  item-1326">
+								<a class="text-decoration-none " href="/sotrudniku/info">Информация для сотрудников</a>
+							</li>
+													<li class="pb-3  item-1328">
+								<a class="text-decoration-none " href="/sotrudniku/dokumenty-prikazy">Документы, приказы</a>
+							</li>
+													<li class="pb-3  item-3756">
+								<a class="text-decoration-none " href="/sotrudniku/ob-yavleniya-o-konkursnom-otbore">Объявления о выборах, конкурсе</a>
+							</li>
+													<li class="pb-3  item-3425">
+								<a class="text-decoration-none " href="/sotrudniku/akkreditatsiya">Аккредитация</a>
+							</li>
+													<li class="pb-3  item-1438">
+								<a class="text-decoration-none " href="/sotrudniku/profsoiuz-rabotnikov">Профсоюз работников</a>
+							</li>
+													<li class="pb-3  item-3620">
+								<a class="text-decoration-none " href="http://dblib.rsreu.ru">Личный кабинет преподавателя</a>
+							</li>
+													<li class="pb-3  item-1473">
+								<a class="text-decoration-none " href="/sotrudniku/informatsionnye-resursy-rgrtu">Информационные ресурсы РГРТУ</a>
+							</li>
+													<li class="pb-3  item-3801">
+								<a class="text-decoration-none " href="/sotrudniku/rossijskoe-po">Отечественное ПО</a>
+							</li>
+													<li class="pb-3  item-1368">
+								<a class="text-decoration-none " href="/sotrudniku/svobodnoe-po">Свободное ПО</a>
+							</li>
+													<li class="pb-3  item-1335">
+								<a class="text-decoration-none " href="/vuz/structure/otdel-okhrany-truda-i-chrezvychajnykh-situatsij">Охрана труда и действия в ЧС</a>
+							</li>
+													<li class="pb-3  item-3771">
+								<a class="text-decoration-none " href="/studentu/praktika-mag">Практика</a>
+							</li>
+													<li class="pb-3  item-3681">
+								<a class="text-decoration-none " href="/sotrudniku/covid-19">Профилактика COVID-19</a>
+							</li>
+													<li class="pb-3  item-3839">
+								<a class="text-decoration-none " href="/sotrudniku/monitoring">Мониторинг</a>
+							</li>
+													<li class="pb-3  item-3843">
+								<a class="text-decoration-none " href="https://new-mail.rsreu.ru">Электронная почта</a>
+							</li>
+													<li class="pb-3  item-4021">
+								<a class="text-decoration-none " href="/sotrudniku/anketa-kachestvo-obrazovatelnykh-uslug">Анкета: качество образовательных услуг</a>
+							</li>
+											</ul>
+			    			</ul>
+</div>
+
+										<div class="d-flex row">
+						<ul class="nav me-auto col-sm-6">
+							<li class="nav-item"><a href="https://vk.com/rgrty" target="_blank" class="nav-link px-2"><svg class="social_icons_d" width="20px" height="20px">
+								<use href="#vk" xlink:href="#vk" />
+							</svg></a></li>
+							<li class="nav-item"><a href="https://ok.ru/group/62279902298231" target="_blank" class="nav-link px-2"><svg class="social_icons_d" height="20px" width="20px">
+								<use href="#ok" xlink:href="#ok" />
+							</svg></a></li>
+							<!--li class="nav-item"><a href="https://www.youtube.com/user/myRSREUniversity/" target="_blank" class="nav-link px-2"><svg class="social_icons_d" height="20px" width="30px">
+								<use href="#youtube" xlink:href="#youtube" />
+							</svg></a></li-->
+							<li class="nav-item"><a href="https://t.me/rgrtu" target="_blank" class="nav-link px-2"><svg class="social_icons_d" width="20px" height="20px">
+								<use href="#telegram" xlink:href="#telegram" />
+							</svg></a></li>
+							<li class="nav-item"><a href="https://rutube.ru/channel/25514015/" target="_blank" class="nav-link px-2"><svg class="social_icons_d" width="31px" height="27px" style="margin-top: -8px; margin-right:-5px">
+								<use href="#rutube2" xlink:href="#rutube" />
+							</svg></a></li>
+							<li class="nav-item"><a href="https://zen.yandex.ru/rgrtu" class="nav-link px-2" target="_blank"><svg class="social_icons_d" width="20px" height="20px">
+								<use href="#dzen" xlink:href="#dzen" />
+							</svg></a></li>
+							
+							<li class="nav-item">
+								<a href="https://max.ru/id6230000655_biz" target="_blank"  class="nav-link px-2">
+									<svg class="social_icons_d" width="20px" height="20px">
+										<use href="#max" xlink:href="#max" />
+									</svg>
+								</a>
+							</li>
+							
+						</ul>
+						<ul class="nav align-items-center col-sm-6 justify-content-end">
+														    
+						<li class="nav-item px-2 py-2 lang-active" aria-checked="true" dir="ltr">
+			<a href="/" title="Русский" class="text-decoration-none">
+							Рус						</a>
+			</li>
+								<li class="nav-item px-2 py-2 "  dir="ltr">
+			<a href="/en/" title="English" class="text-decoration-none">
+							Eng						</a>
+			</li>
+			
+
+														<li class="nav-item"><a href="/tel" class="nav-link px-2 fs-5"><i class="bi bi-telephone"></i></a></li>
+							<li class="nav-item"><a href="javascript:void(0);" onclick="toggleSpecial()" class="nav-link link-dark_ px-2 button-toggle-special">
+								<svg width="42" height="42" style="margin-top: -6px; margin-bottom: -6px;"><use xlink:href="#eye"></use></svg>
+							</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</header>
+					<div style="margin-top: -2px"></div>
+			 
+
+
+
+<section id="img_slide">
+	<div id="imgslide" class="carousel slide mb-6" data-bs-ride="carousel">
+		<div class="carousel-indicators">
+			<button type="button" data-bs-target="#imgslide" data-bs-slide-to="0" class="active" aria-current="true" aria-label="РГРТУ"></button>
+			<button type="button" data-bs-target="#imgslide" data-bs-slide-to="1" aria-label="Диктант"></button>
+		</div>
+		<div class="carousel-inner">
+			<div class="carousel-item active">
+			    <div class="dark-back"></div>
+			    <div class="d-block w-100 imgSlide" style="background-image: url('/modules/mod_imgslide/images/fasad_snow.png'); background-repeat: no-repeat; background-size: cover; background-position: 92% 50%"></div>
+				<div class="container">
+					<div class="carousel-caption text-start pb-5">
+						<h1 class="fw-bold display-5" style="text-shadow: 1px 1px 2px #000;">Рязанский государственный</h1><h1 class="fw-bold display-3" style="text-shadow: 1px 1px 2px #000;">РАДИОТЕХНИЧЕСКИЙ УНИВЕРСИТЕТ</h1>
+						<h1 class="fw-bold display-5" style="text-shadow: 1px 1px 2px #000;">имени В.Ф. Уткина</h1>
+						
+					</div>
+				</div>
+			</div><!--carousel-item-->
+			<!--div class="carousel-item">
+			    <div class="dark-back"></div>
+			    <div class="d-block w-100 imgSlide"  style="background-image: url('/modules/mod_imgslide/images/top_ii.webp'); background-repeat: no-repeat; background-size: cover; background-position: 92% 50%"></div>
+				<div class="container">
+					<div class="carousel-caption text-start pb-5">
+						<h4 class="fw-bold" style="text-shadow: 1px 1px 2px #000;">РГРТУ среди 19 лучших вузов-победителей</br> федерального проекта по подготовке</h4>
+						<h1 class="fw-bold display-5 text-uppercase mb-3" style="text-shadow: 1px 1px 2px #000;"> ТОП-специалистов в сфере<br> искусственного интеллекта</h1>
+						<a class="btn btn-info btn-lg" href="/croii/obrazovatelnye-programmy">Поступай к нам, будь в ТОПе</a>
+						
+					</div>
+				</div>
+			</div--><!--carousel-item-->
+			<div class="carousel-item ">
+			    <div class="dark-back"></div>
+			    <div class="d-block w-100 imgSlide" style="background-image: url('/modules/mod_imgslide/images/dictant2026.webp'); background-repeat: no-repeat; background-size: cover; background-position: 92% 50%"></div>
+				<div class="container">
+					<div class="carousel-caption text-start pb-5">
+						<h1 class="fw-bold display-5" style="text-shadow: 1px 1px 2px #000;">Международный <br>математический <br>диктант в РГРТУ</h1>
+						<h1 class="fw-bold display-5 text-uppercase" style="text-shadow: 1px 1px 2px #000;">29 ноября 2026</h1>
+						<a class="btn btn-warning btn-lg" href="https://www.t-math.ru/#application">Регистрация</a> <a class="btn btn-warning btn-lg" href="https://rsreu.ru/events2/official-events/18073-item-18073">О мероприятии</a>
+					</div>
+				</div>
+			</div><!--carousel-item-->
+		
+			
+		</div><!--carousel-inner-->
+		<button class="carousel-control-prev" type="button" data-bs-target="#imgslide" data-bs-slide="prev">
+			<span class="carousel-control-prev-icon" aria-hidden="true"></span>
+			<span class="visually-hidden">Назад</span>
+		</button>
+		<button class="carousel-control-next" type="button" data-bs-target="#imgslide" data-bs-slide="next">
+			<span class="carousel-control-next-icon" aria-hidden="true"></span>
+			<span class="visually-hidden">Вперед</span>
+		</button>
+	</div><!--imgslide-->
+</section>
+
+
+
+											<section id="news_top" class="bg-light py-lg-5 py-3">
+    <div class="container">
+	<h3 class="fw-bold mb-lg-3 mb-3">
+		<a href="/events2">Новости и события</a>
+	</h3>
+	<div class="row row-cols-1 row-cols-lg-3 ">
+		    <div class="col mb-4">
+		<div class="card bg-white shadow-m h-100 border-0">
+    <img src="/images/stories/dik_copy.jpg" class="card-img-top" alt="">    <div class="card-body">
+    	<h4 class="card-title py-2"><a href="/events2/official-events/18073-item-18073" class="stretched-link text-decoration-none">Международный математический диктант пройдёт в РГРТУ</a></h4>
+    	<div class="card-text"><p></p>
+</div>
+    </div>
+    <div class="card-footer bg-white border-0">
+	<span class="float-start text-body-secondary"><i class="bi bi-calendar3 me-1"></i>29 ноября</span>
+	<span class="float-end"><i class="bi bi-arrow-right"></i></span>
+    </div>
+</div>
+	    </div>
+		    <div class="col mb-4">
+		<div class="card bg-white shadow-m h-100 border-0">
+    <img src="/images/stories/olimpiada.jpg" class="card-img-top" alt="">    <div class="card-body">
+    	<h4 class="card-title py-2"><a href="/events2/official-events/18080-item-18080" class="stretched-link text-decoration-none">Прими участие в студенческой олимпиаде РГРТУ по химии</a></h4>
+    	<div class="card-text"><p></p>
+</div>
+    </div>
+    <div class="card-footer bg-white border-0">
+	<span class="float-start text-body-secondary"><i class="bi bi-calendar3 me-1"></i>26 ноября</span>
+	<span class="float-end"><i class="bi bi-arrow-right"></i></span>
+    </div>
+</div>
+	    </div>
+		    <div class="col mb-4">
+		<div class="card bg-white shadow-m h-100 border-0">
+    <img src="/images/stories/id.jpg" class="card-img-top" alt="">    <div class="card-body">
+    	<h4 class="card-title py-2"><a href="/events2/official-events/18079-item-18079" class="stretched-link text-decoration-none">Студенты могут оформить льготный билет на электричку с помощью Цифрового ID</a></h4>
+    	<div class="card-text"><p></p>
+</div>
+    </div>
+    <div class="card-footer bg-white border-0">
+	<span class="float-start text-body-secondary"><i class="bi bi-calendar3 me-1"></i>26 ноября</span>
+	<span class="float-end"><i class="bi bi-arrow-right"></i></span>
+    </div>
+</div>
+	    </div>
+		</div>
+    </div>
+</section>
+<section id="news_other" class="container-fluid bg-light">
+	<div class="row row-cols-1 row-cols-lg-4 row-cols-md-2">
+		    	
+<div class="col border-start border-end border-1">
+    <div class="card h-100 border-0 bg-light">
+	<div class="card-body">
+	    		<a href="/events2/official-events/18078-item-18078" class="stretched-link text-decoration-none">
+		    Как в РГРТУ создают спутник для прогнозирования космической погоды?		</a>
+	    	</div>
+	<div class="card-footer bg-light border-0">
+	    <span class="float-start text-secondary"><i class="bi bi-calendar3 me-1"></i>26 ноября</span>
+	    <span class="float-end"><i class="bi bi-arrow-right"></i></span>
+	</div>
+    </div>
+</div>
+	    	    	
+<div class="col border-start border-end border-1">
+    <div class="card h-100 border-0 bg-light">
+	<div class="card-body">
+	    		<a href="/events2/official-events/18077-item-18077" class="stretched-link text-decoration-none">
+		    О космических разработках РГРТУ рассказали на ресурсах федерального проекта «Кадры для космоса»		</a>
+	    	</div>
+	<div class="card-footer bg-light border-0">
+	    <span class="float-start text-secondary"><i class="bi bi-calendar3 me-1"></i>26 ноября</span>
+	    <span class="float-end"><i class="bi bi-arrow-right"></i></span>
+	</div>
+    </div>
+</div>
+	    	    	
+<div class="col border-start border-end border-1">
+    <div class="card h-100 border-0 bg-light">
+	<div class="card-body">
+	    		<a href="/events2/official-events/18076-item-18076" class="stretched-link text-decoration-none">
+		    Студент РГРТУ вошёл в десятку студентов со всей России, получивших возможность побывать на космодроме Байконур		</a>
+	    	</div>
+	<div class="card-footer bg-light border-0">
+	    <span class="float-start text-secondary"><i class="bi bi-calendar3 me-1"></i>26 ноября</span>
+	    <span class="float-end"><i class="bi bi-arrow-right"></i></span>
+	</div>
+    </div>
+</div>
+	    	    	
+<div class="col border-start border-end border-1">
+    <div class="card h-100 border-0 bg-light">
+	<div class="card-body">
+	    		<a href="/events2/official-events/18074-item-18074" class="stretched-link text-decoration-none">
+		    Технологии сами себя не освоят		</a>
+	    	</div>
+	<div class="card-footer bg-light border-0">
+	    <span class="float-start text-secondary"><i class="bi bi-calendar3 me-1"></i>26 ноября</span>
+	    <span class="float-end"><i class="bi bi-arrow-right"></i></span>
+	</div>
+    </div>
+</div>
+	    	</div>
+</section>
+
+
+<div class="custom home-news-buttons"  >
+	<div class="text-center mx-auto py-5 container-fluid bg-light"><a class="btn btn-lg btn-primary me-3 mb-3" href="/events2" role="button">Все новости</a> <a class="btn btn-lg btn-secondary me-3 mb-3" role="button" href="/vuz/nauka/conferences">Конференции</a></div></div>
+
+							<section class="  pt-lg-5 pt-3 home-anons">
+    <div class="container">
+	<h3><a href="/events2/anons">Анонсы</a></h3>
+    <ul class="list-unstyled">
+    		    <li>
+	   	<a class="d-block py-2 link-body-emphasis text-decoration-none " href="/events2/anons/501-category-501/17939-item-17939"><h6 class="mb-0">Межрегиональная олимпиада школьников имени И. Я. Верченко по математике и криптографии</h6>					<small class="text-body-secondary">29.11.26</small>
+			<span class="d-none">string(15) "29 ноября"
+</span>
+		    		</a>
+               			
+
+		
+		       
+	</li>
+		    <li>
+	   	<a class="d-block py-2 link-body-emphasis text-decoration-none " title="XХXIX Всероссийская конференция «Биотехнические, медицинские и экологические системы, измерительные устройства и робототехнические комплексы»  (БИОМЕДСИСТЕМЫ–2026)" href="/vuz/nauka/conferences/17924-item-17924"><h6 class="mb-0">XХXIX Всероссийская конференция «Биотехнические, медицинские и экологические системы, измерительные устройства и робототехнические комплексы» ...</h6>					<small class="text-body-secondary">02.12.26</small>
+			<span class="d-none">string(15) "28 ноября"
+</span>
+		    		</a>
+               			
+
+		
+		       
+	</li>
+		    <li>
+	   	<a class="d-block py-2 link-body-emphasis text-decoration-none " href="/events2/anons/501-category-501/17998-item-17998"><h6 class="mb-0">Конкурс студенческих НИР «IT OPEN»</h6>					<small class="text-body-secondary">10.12.26</small>
+			<span class="d-none">string(15) "28 ноября"
+</span>
+		    		</a>
+               			
+
+		
+		       
+	</li>
+		    <li>
+	   	<a class="d-block py-2 link-body-emphasis text-decoration-none " href="/vuz/nauka/conferences/17916-item-17916"><h6 class="mb-0">X Международный научно-технический форум «Современные технологии в науке и образовании» (СТНО–2027)</h6>					<small class="text-body-secondary">03.03.27</small>
+			<span class="d-none">string(15) "28 ноября"
+</span>
+		    		</a>
+               			
+
+		
+		       
+	</li>
+	
+
+</ul>
+</div>
+</section><section class="   py-3 home-news">
+    <div class="container">
+	<h3><a href="/events2/info">Объявления и информация</a></h3>
+    <ul class="list-unstyled">
+    		    <li>
+	   	<a class="d-block py-2 link-body-emphasis text-decoration-none " href="/sotrudniku/info/18083-item-18083"><h6 class="mb-0">Приказ № 461 от 27.11.2026 О проведении конференции работников </h6>					<small class="text-body-secondary">27.11.26</small>
+			<span class="d-none">string(15) "27 ноября"
+</span>
+		    		</a>
+               			
+
+		
+		       
+	</li>
+		    <li>
+	   	<a class="d-block py-2 link-body-emphasis text-decoration-none " href="/sotrudniku/ob-yavleniya-o-konkursnom-otbore/18082-item-18082"><h6 class="mb-0">Конкурсный отбор на замещение должностей профессорско-преподавательского состава</h6>					<small class="text-body-secondary">27.11.26</small>
+			<span class="d-none">string(15) "27 ноября"
+</span>
+		    		</a>
+               			
+
+		
+		       
+	</li>
+		    <li>
+	   	<a class="d-block py-2 link-body-emphasis text-decoration-none " href="/vuz/nauka/info/18025-item-18025"><h6 class="mb-0">Премия Губернатора Рязанской области «Молодой ученый года»</h6>					<small class="text-body-secondary">23.11.26</small>
+			<span class="d-none">string(15) "29 ноября"
+</span>
+		    		</a>
+               			
+
+		
+		       
+	</li>
+		    <li>
+	   	<a class="d-block py-2 link-body-emphasis text-decoration-none " href="/studentu/informatsiya-dlya-uchastnikov-mso"><h6 class="mb-0">Межрегиональная студенческая олимпиада по профилю 10.00.00 «Информационная безопасность» 3АЩИТА ИНФОРМАЦИИ</h6>					<small class="text-body-secondary">20.11.26</small>
+			<span class="d-none">string(15) "29 ноября"
+</span>
+		    		</a>
+               			
+
+		
+		       
+	</li>
+		    <li>
+	   	<a class="d-block py-2 link-body-emphasis text-decoration-none " href="/sotrudniku/info/17997-item-17997"><h6 class="mb-0">Коллективные переговоры между профкомом работников и администрацией вуза по подготовке и заключению Коллективного договора на очередной срок</h6>					<small class="text-body-secondary">02.11.26</small>
+			<span class="d-none">string(15) "28 ноября"
+</span>
+		    		</a>
+               			
+
+		
+		       
+	</li>
+	
+
+</ul>
+</div>
+</section><section class="  text-bg-dark-blue py-lg-5 py-3 home-last-updated">
+    <div class="container">
+	<h3>Последние обновленные материалы</h3>
+	<ul class="list-unstyled mb-0">
+		<li>
+		<a href="/sotrudniku/info/18083-item-18083" class="d-block py-2 link-light text-decoration-none">
+		    <h6>Приказ № 461 от 27.11.2026 О проведении конференции работников </h6>
+		    <small class="text-secondary">Информация для сотрудников — 27&nbsp;ноября</small>
+		</a>
+	</li>
+		<li>
+		<a href="/vuz/leaders/academic-council/konferentsiya-rabotnikov-i-obuchayushchikhsya-universiteta" class="d-block py-2 link-light text-decoration-none">
+		    <h6>Конференция  работников и обучающихся Университета</h6>
+		    <small class="text-secondary">Управление университетом — 27&nbsp;ноября</small>
+		</a>
+	</li>
+		<li>
+		<a href="/faculties/voenny-uchebnyj-centr/podgotovka-kadrovykh-oficerov2" class="d-block py-2 link-light text-decoration-none">
+		    <h6> Подготовка офицеров для военной службы по контракту в военном учебном центре</h6>
+		    <small class="text-secondary">Военный учебный центр — 27&nbsp;ноября</small>
+		</a>
+	</li>
+		<li>
+		<a href="/vuz/nauka/conferences/vserossijskaya-nauchno-tekhnicheskaya-konferentsiya-aktualnye-problemy-sovremennoj-nauki-i-proizvodstva/spisok-uchastnikov-konferentsii/12459-item-12459" class="d-block py-2 link-light text-decoration-none">
+		    <h6>Секция «Современные проблемы экономики и управления»</h6>
+		    <small class="text-secondary">Список участников конференции Актуальные проблемы современной науки и производства — 27&nbsp;ноября</small>
+		</a>
+	</li>
+		<li>
+		<a href="/vuz/nauka/conferences/vserossijskaya-nauchno-tekhnicheskaya-konferentsiya-aktualnye-problemy-sovremennoj-nauki-i-proizvodstva/spisok-uchastnikov-konferentsii/12457-item-12457" class="d-block py-2 link-light text-decoration-none">
+		    <h6>Секция «Радиотехнические и электронные системы и устройства»</h6>
+		    <small class="text-secondary">Список участников конференции Актуальные проблемы современной науки и производства — 27&nbsp;ноября</small>
+		</a>
+	</li>
+		</ul>
+    </div>
+</section>
+
+
+<div class="custom home-resources"  >
+	<section class="bg-light container-fluid">
+<h2 class="pt-5 text-center">Электронные ресурсы</h2>
+<div class="py-lg-5 py-md-3 py-sm-1">
+<div class="row row-cols-1 row-cols-md-3 row-cols-xl-6 border-start border-end border-1 border-dark" style="--bs-border-opacity: 0.08;">
+<div class="col py-2 text-center border-start border-end border-1 border-dark" style="--bs-border-opacity: 0.08;"><span class="display-6 text-secondary"><i class="bi bi-mortarboard-fill"></i></span>
+<h5 class="text-uppecase py-2"><a href="https://edu.rsreu.ru" target="_blank">Образовательный портал РГРТУ</a></h5>
+<p>учебные планы, текущая успеваемость, общение с преподавателями, портфолио</p>
+</div>
+<div class="col py-2 text-center border-start border-end border-1 border-dark" style="--bs-border-opacity: 0.08;"><span class="display-6 text-secondary"><i class="bi bi-globe-central-south-asia"></i></span>
+<h5 class="text-uppecase py-2"><a href="https://cdo.rsreu.ru" target="_blank">Система дистанционного обучения</a></h5>
+<p>электронные курсы для студентов и дополнительного образования</p>
+</div>
+<div class="col py-2 text-center border-start border-end border-1 border-dark" style="--bs-border-opacity: 0.08;"><span class="display-6 text-secondary"><i class="bi bi-book"></i></span>
+<h5 class="text-uppecase py-2"><a href="/vuz/structure/biblioteka/elektronnye-resursy-nauchnoj-biblioteki" target="_blank">Электронные библиотечные ресурсы</a></h5>
+<p>электронный каталог библиотеки РГРТУ, электронные библиотечные системы</p>
+</div>
+<div class="col py-2 text-center border-start border-end border-1 border-dark" style="--bs-border-opacity: 0.08;"><span class="display-6 text-secondary"><i class="bi bi-person-workspace"></i></span>
+<h5 class="text-uppecase py-2"><a href="https://job.rsreu.ru" target="_blank">Трудоустройство выпускников РГРТУ</a></h5>
+<p>для студентов и выпускников</p>
+</div>
+<div class="col py-2 text-center border-start border-end border-1 border-dark" style="--bs-border-opacity: 0.08;"><span class="display-6 text-secondary"><i class="bi bi-person-lines-fill"></i></span>
+<h5 class="text-uppecase  py-2"><a href="https://dblib.rsreu.ru" target="_blank">Кабинет преподавателя</a></h5>
+<p>публикации преподавателя, кабинет кафедры, объекты интеллектуальной собственности</p>
+</div>
+<div class="col py-2 text-center border-start border-end border-1 border-dark" style="--bs-border-opacity: 0.08;"><span class="display-6 text-secondary"><i class="bi bi-calendar-week"></i></span>
+<h5 class="text-uppecase  py-2"><a href="https://rasp.rsreu.ru" target="_blank">Расписание занятий</a></h5>
+<p>Расписание по группам и преподавателям</p>
+</div>
+</div>
+</div>
+</section></div>
+
+
+<div class="custom home-organizations"  >
+	<section class="py-5">
+<div class="container">
+<div class="row row-cols-1 row-cols-lg-3 row-cols-md-2 g-3">
+<div class="col">
+<div class="card card-primary-hover h-100 text-white text-center border-0">
+<div class="card-body">
+<h4 class="card-title"><a class="stretched-link link-light text-decoration-none" href="http://rssk.ru" target="_blank">Колледж РГРТУ</a></h4>
+</div>
+</div>
+</div>
+<!--col-->
+<div class="col">
+<div class="card h-100 card-primary-hover text-white text-center border-0">
+<div class="card-body">
+<h4 class="card-title">«Вестник РГРТУ»</h4>
+<a class="stretched-link text-white text-decoration-none" href="https://vestnik.rsreu.ru" target="_blank">Научно-технический журнал</a></div>
+</div>
+</div>
+<!--col-->
+<div class="col">
+<div class="card h-100 card-primary-hover text-white text-center border-0">
+<div class="card-body">
+<h4 class="card-title">Содружество выпускников</h4>
+<a class="stretched-link text-white text-decoration-none" href="https://rrti.ru/" target="_blank">рязанского радиотехнического</a></div>
+</div>
+</div>
+<!--col-->
+<div class="col">
+<div class="card h-100 card-primary-hover text-white text-center border-0">
+<div class="card-body">
+<h4 class="card-title">Радиоволна</h4>
+<a class="stretched-link text-white text-decoration-none" href="https://radiovolna.rsreu.ru" target="_blank">Бассейн РГРТУ</a></div>
+</div>
+</div>
+<!--col-->
+<div class="col">
+<div class="card h-100 card-primary-hover text-white text-center border-0">
+<div class="card-body">
+<h4 class="card-title">Автошкола</h4>
+<a class="stretched-link text-white text-decoration-none" href="https://avtoschool.rsreu.ru" target="_blank">подготовка водителей категорий «A» и «B»</a></div>
+</div>
+</div>
+<!--col-->
+<div class="col">
+<div class="card h-100 card-primary-hover text-white text-center border-0">
+<div class="card-body">
+<h4 class="card-title">Зеленый бор</h4>
+<a class="stretched-link text-white text-decoration-none" href="https://zeleniy-bor.rsreu.ru" target="_blank">Оздоровительно-спортивная база</a></div>
+</div>
+</div>
+<!--col--></div>
+<!--row--></div>
+</section></div>
+
+
+<div class="custom home-edu-complementary"  >
+	<section class="container-fluid bg-primary py-5 text-white" style="background-image: url('/images/assets/fon2000x600gradient_gerb.jpg'); background-size: cover; background-position: 60% top;">
+<div class="container">
+<div class="row">
+<div class="col-lg-6 order-lg-1 order-2 py-lg-5 py-md-3 py-sm-1">
+<p class="fw-bold mb-3"><a href="/vuz/structure/ido/podgotovitelnye-kursy/podgotovitelnye-kursy" target="_blank" class="link-light">Подготовительные курсы</a></p>
+<p class="fw-bold mb-3"><a href="/fms" target="_blank" class="link-light">Физико-математическая школа</a></p>
+<p class="fw-bold mb-3"><a href="/gshp" target="_blank" class="link-light">Городская школа программистов</a></p>
+<p class="fw-bold mb-3"><a href="https://робошкола-ргрту.рф/" target="_blank" class="link-light">Городская робошкола</a></p>
+<p class="fw-bold mb-3"><a href="/vuz/structure/ido/perepodgotovka-kadrov" target="_blank" class="link-light">Курсы повышения квалификации</a></p>
+<p class="fw-bold mb-3"><a href="/vuz/structure/ido/perepodgotovka-kadrov" target="_blank" class="link-light">Программы переподготовки кадров</a></p>
+</div>
+<div class="col-lg-6 order-lg-2 order-1 py-lg-5 py-md-3 py-sm-1">
+<h2 class="display-5 text-white text-uppercase  mb-4">Дополнительное образование</h2>
+<p><a class="btn btn-outline-light btn-lg" href="/vuz/structure/ido">Управление непрерывного образования</a></p>
+</div>
+</div>
+</div>
+</section></div>
+
+
+<div class="custom home-edu-collaboration"  >
+	<section class="container-fluid bg-light py-5">
+<div class="container">
+<div class="row">
+<div class="col-lg-6 py-lg-5 py-md-3 py-sm-1">
+<h2 class="display-6 fw-bold text-uppercase mb-4">Совместные образовательные проекты</h2>
+</div>
+<div class="col-lg-6 py-lg-5 py-md-3 py-sm-1">
+<p class="fw-bold mb-3"><a href="/faculties/fvt/kafedri/evm/avtorizovannyj-uchebnyj-tsentr-d-link" target="_blank" class="link-body-emphasis">Учебный центр D-link</a></p>
+<p class="fw-bold mb-3"><a href="/studentu/dopolnitelnye-obrazovatelnye-programmy/sovmestnyj-obrazovatelnyj-proekt-rgrtu-sbertekh/obshchie-svedeniya" target="_blank" class="link-body-emphasis">РГРТУ –&nbsp;СберТех</a></p>
+<p class="fw-bold mb-3"><a href="/studentu/dopolnitelnye-obrazovatelnye-programmy/sotrudnichestvo-rgrtu-i-okb-spektr" target="_blank" class="link-body-emphasis">РГРТУ –&nbsp;ОКБ «СПЕКТР»</a></p>
+<p class="fw-bold mb-3"><a href="/studentu/dopolnitelnye-obrazovatelnye-programmy/sotrudnichestvo-rgrtu-i-npk-kbm" target="_blank" class="link-body-emphasis">РГРТУ –&nbsp;НПК «КБМ»</a></p>
+<p class="fw-bold mb-3"><a href="/studentu/dopolnitelnye-obrazovatelnye-programmy/sotrudnichestvo-rgrtu-i-zavoda-krasnoe-znamya" target="_blank" class="link-body-emphasis">РГРТУ –&nbsp;Завод «Красное Знамя»</a></p>
+</div>
+</div>
+</div>
+</section></div>
+
+
+<div class="custom home-military-center"  >
+	<section class="vuc_banner container-fluid bg-dark py-5 text-white position-relative" style="background-image: url('/images/assets/vuc_fon.jpg'); background-repeat: no-repeat; background-attachment: fixed; background-size: cover;">
+<div class="container">
+<div class="row">
+<div class="text-center py-5">
+<p class="display-5 mb-4">Подготовка кадровых офицеров, офицеров и солдат запаса</p>
+<p class="display-1 fw-bold mb-3">Военный учебный центр</p>
+<p><a class="btn btn-light btn-lg stretched-link" href="/faculties/voenny-uchebnyj-centr">Подробнее</a></p>
+</div>
+</div>
+</div>
+</section></div>
+
+
+<div class="custom home-partners-and-government"  >
+	<section class="container py-5">
+<div class="row row-cols-1 row-cols-lg-5 row-cols-md-2 g-3">
+<div class="col">
+<div class="card h-100 text-bg-dark-blue text-center border-0" style="background-image: url('/images/assets/fon2000x600gradient_gerb.jpg'); background-size: cover; background-position: 50% 50%;">
+<div class="card-body"><a class="stretched-link text-white text-decoration-none" href="/vuz/info/partnery" target="_blank">
+<h4 class="card-title">Наши партнёры</h4>
+</a></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 text-bg-dark-blue text-center border-0" style="background-image: url('/images/assets/fon2000x600gradient_gerb.jpg'); background-size: cover; background-position: 50% 50%;">
+<div class="card-body"><a class="stretched-link text-white text-decoration-none" href="/vuz/info/protivodejstvie-korruptsii" target="_blank">
+<h4 class="card-title">Противодействие коррупции</h4>
+</a></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 text-bg-dark-blue text-center border-0" style="background-image: url('/images/assets/fon2000x600gradient_gerb.jpg'); background-size: cover; background-position: 50% 50%;">
+<div class="card-body"><a class="stretched-link text-white text-decoration-none" href="/vuz/info/2015-11-24-13-02-46" target="_blank">
+<h4 class="card-title">Нет терроризму</h4></a>
+</div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 text-bg-dark-blue text-center border-0" style="background-image: url('/images/assets/fon2000x600gradient_gerb.jpg'); background-size: cover; background-position: 50% 50%;">
+<div class="card-body"><a class="stretched-link text-white text-decoration-none" href="https://www.minobrnauki.gov.ru/" target="_blank">
+<h4 class="card-title">Сайт минобрнауки РФ</h4>
+</a></div>
+</div>
+</div>
+<div class="col">
+<div class="card h-100 text-bg-dark-blue text-center border-0" style="background-image: url('/images/assets/fon2000x600gradient_gerb.jpg'); background-size: cover; background-position: 50% 50%;">
+<div class="card-body"><a class="stretched-link text-white text-decoration-none" href="/events2/info/604-category-604/16827-item-16827" >
+<h4 class="card-title">Поддержка участников СВО</h4>
+</a></div>
+</div>
+</div>
+</section></div>
+
+
+<div class="custom home-related-projects"  >
+	<section class="container-fluid pb-5">
+<div class="row justify-content-md-center_ row-cols-1_ row-cols-xxl-2_ g-4 text-center_ justify-content-md-center" style="max-width: 1500px; margin-left: auto; margin-right: auto;">
+<div class="col-auto"><a href="https://facultetus.ru/university/rsreu" target="_blank"> <img src="/images/ban_ners/fakultetus.jpg" class="img-fluid" width="700" height="90" alt="Факультетус" /> </a></div>
+<div class="col-auto"><a href="/vuz/npr"> <img src="/images/ban_ners/npr.png" class="img-fluid" width="700" height="90" alt="Национальные проекты России" /> </a></div>
+<div class="col-auto"><a href="https://univertechpred.ru" target="_blank"> <img src="/images/ban_ners/univertechpred.jpg" class="img-fluid" width="520" height="130" alt="Платформа университетского технологического предпринимательства" /> </a></div>
+<!--div class="col-auto"><a href="https://bpla.2035.university" target="_blank"> <img src="/images/ban_ners/bpla2025.jpg" class="img-fluid" width="1160" height="150" alt="Кадры для беспилотных авиационных систем" /> </a></div-->
+</div>
+</section></div>
+
+												<footer class="pt-5 text-bg-primary">
+			<div class="container">
+									<div class="row row-cols-1 row-cols-lg-4 justify-content-center gx-lg-5">
+						<div class="col text-center">
+							<a href="/" class="mb-3 d-block link-light">
+								<svg height="100" width="90">
+								    <use xlink:href="/templates/rrtustyle/images/pic/gerb_sm.svg#gerb_sm" href="/templates/rrtustyle/images/pic/gerb_sm.svg#gerb_sm" class="footer-logo">
+								    <!--img src="/templates/rrtustyle/images/pic/gerb_white_sm.svg" height="100px" width="90px" class="social_icons_w"-->
+								</svg>
+							</a>
+							
+							<h5 class="fw-bold">ФГБОУ ВО<br> «Рязанский государственный радиотехнический университет <br>им. В.Ф. Уткина» </h5>
+							<!--h6 class="small">Федеральное государственное бюджетное <br> образовательное учреждение высшего образования <br>«Рязанский государственный радиотехнический университет <br> им В.Ф.Уткина» </h6-->
+						</div>
+						<div class="col">
+							<h4 class="fw-bold">Об университете</h4>
+								<p><a href="/sveden" class="link-light link-offset-2 link-underline-opacity-10 link-underline-opacity-100-hover p-0">Сведения об образовательной организации</a></p>
+								<p><a href="/faculties" class="link-light link-offset-2 link-underline-opacity-10 link-underline-opacity-100-hover p-0">Факультеты и кафедры</a></p>
+								<p><a href="/vuz/structure" class="link-light link-offset-2 link-underline-opacity-10 link-underline-opacity-100-hover p-0">Структура университета</a></p>
+								<p><a href="/sveden/education/eduop" class="link-light link-offset-2 link-underline-opacity-10 link-underline-opacity-100-hover p-0">Образовательные программы</a></p>
+								<p><a href="/vuz/info/partnery" class="link-light link-offset-2 link-underline-opacity-10 link-underline-opacity-100-hover p-0">Партнёры</a></p>
+						</div>
+						<div class="col">
+							<h4 class="fw-bold">Контакты РГРТУ</h4>
+								<p><a class="link-light link-offset-2 link-underline-opacity-10 link-underline-opacity-100-hover" href="https://yandex.ru/maps/-/CDBPQ-~d" target="_blank">390005, г. Рязань, ул. Гагарина, д. 59/1</a></p>
+								<p><i class="bi bi-envelope me-2 me-sm-1"></i><a class="link-light link-offset-2 link-underline-opacity-10 link-underline-opacity-100-hover" href="mailto:rgrtu@rsreu.ru"> rgrtu@rsreu.ru </a> официальная почта</p>
+								<p><i class="bi bi-telephone me-2 me-sm-1"></i><a class="link-light link-offset-2 link-underline-opacity-10 link-underline-opacity-100-hover" href="tel:+74912720303"> +7 (4912) 72–03–03</a>  приёмная ректора</p>
+								<p><i class="bi bi-telephone me-2 me-sm-1"></i><a class="link-light link-offset-2 link-underline-opacity-10 link-underline-opacity-100-hover" href="tel:+74912922215"> +7 (4912) 92–22–15</a>  отдел документационного обеспечения (ОДиЭДО)</p>
+								<p><a class="link-light link-offset-2 link-underline-opacity-10 link-underline-opacity-100-hover" href="https://rsreu.ru/sveden/common#time">Режим, график работы</a> </p>
+								<p>
+									<a class="link-light link-offset-2 link-underline-opacity-10 link-underline-opacity-100-hover" href="/tel"> Телефонный справочник РГРТУ</a>
+								</p>
+						</div>
+						<div class="col">
+							<h4 class="fw-bold">Приёмная комиссия</h4>
+								<p><a class="link-light link-offset-2 link-underline-opacity-10 link-underline-opacity-100-hover" href="/abitur">Поступающим в РГРТУ</a></p> 
+								<p>Консультация по вопросам поступления в РГРТУ:<br>
+								<i class="bi bi-telephone me-2 me-sm-1 ms-2"></i><a class="link-light link-offset-2 link-underline-opacity-10 link-underline-opacity-100-hover" href="tel:+74912720424"> +7 (4912) 72–04–24</a> 
+								<br><i class="bi bi-telephone me-2 me-sm-1 ms-2"></i><a class="link-light link-offset-2 link-underline-opacity-10 link-underline-opacity-100-hover" href="tel:+74912720420"> +7 (4912) 72–04–20</a><br>
+								<i class="bi bi-telephone me-2 me-sm-1 ms-2"></i><a class="link-light link-offset-2 link-underline-opacity-10 link-underline-opacity-100-hover" href="tel:+74912720332"> +7 (4912) 72–03–32 </a><br>
+								<i class="bi bi-telephone me-2 me-sm-1 ms-2"></i><a class="link-light link-offset-2 link-underline-opacity-10 link-underline-opacity-100-hover" href="tel:+74912720399"> +7 (4912) 72–03–99 </a><br>
+								<i class="bi bi-envelope me-2 me-sm-1 ms-2"></i> <a class="link-light link-offset-2 link-underline-opacity-10 link-underline-opacity-100-hover" href="mailto:pk@rsreu.ru">pk@rsreu.ru</a> </p> 
+								<p><a class="link-light link-offset-2 link-underline-opacity-10 link-underline-opacity-100-hover" href="https://yandex.ru/maps/-/CDBPQSIQ" target="_blank">390005, г. Рязань, ул. Гагарина, д. 59/1, левое крыло, ауд. 134</a></p>
+								
+								<p><a class="link-light link-offset-2 link-underline-opacity-10 link-underline-opacity-100-hover" href="/abitur/perevod-iz-drugikh-vuzov">Перевод из других вузов</a> <br> 
+								
+								<p><a class="link-light link-offset-2 link-underline-opacity-10 link-underline-opacity-100-hover" href="https://vk.com/rgrtu_pk" target="_blank">ВКонтакте</a></p>
+						</div>
+					</div>
+					<div class="d-flex flex-column flex-sm-row justify-content-between py-4 mt-4 border-white border-top border-opacity-25">
+						<p> ФГБОУ ВО «РГРТУ» &copy; 2026</p>
+						<ul class="list-unstyled d-flex">
+							<li>
+								<a href="https://vk.com/rgrty" target="_blank">
+									<svg class="social_icons_w" width="20" height="20">
+										<use href="#vk" xlink:href="#vk" />
+									</svg>
+								</a>
+							</li>
+							<li class="ms-3">
+							    <a href="https://ok.ru/group/62279902298231" target="_blank">
+									<svg class="social_icons_w" width="20px" height="20px">
+										<use href="#ok" xlink:href="#ok" />
+									</svg>
+								</a>
+							</li>
+							<li class="ms-3">
+								<a href="https://www.youtube.com/user/myRSREUniversity/" target="_blank">
+									<svg class="social_icons_w" width="30" height="20">
+										<use href="#youtube" xlink:href="#youtube" />
+									</svg>
+								</a>
+							</li>
+							<li class="ms-3">
+								<a href="https://t.me/rgrtu" target="_blank">
+									<svg class="social_icons_w" width="20" height="20">
+										<use href="#telegram" xlink:href="#telegram" />
+									</svg>
+								</a>
+							</li>
+							<li class="ms-3">
+								<a href="https://rutube.ru/channel/25514015/" target="_blank">
+									<svg class="social_icons_w" width="31" height="27" style="margin-top: -8px">
+										<use href="#rutube2" xlink:href="#rutube" />
+									</svg>
+								</a>
+							</li>
+							<li class="ms-3">
+								<a href="https://zen.yandex.ru/rgrtu" target="_blank">
+									<svg class="social_icons_w" width="20" height="20">
+										<use href="#dzen" xlink:href="#dzen" />
+									</svg>
+								</a>
+							</li>
+							<li class="ms-3">
+								<a href="https://max.ru/id6230000655_biz" target="_blank">
+									<svg class="social_icons_w" width="20px" height="20px">
+										<use href="#max" xlink:href="#max" />
+									</svg>
+								</a>
+							</li>
+						</ul>
+					</div>
+											</div><!--container-->
+		</footer>
+		
+		<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" display="none"><!-- icons -->
+			<symbol width="20" height="20" viewBox="0 0 20 20" id="vk">
+				<title>Канал РГРТУ в сети ВКонтакте</title>
+				<path d="M9.6 0C7.343.06 5.012-.164 2.827.522 1.237 1.017.34 2.632.193 4.212-.13 7.033.039 9.882.009 12.716c.08 1.893-.052 4.007 1.15 5.604 1.273 1.55 3.449 1.572 5.287 1.654 2.903.01 5.814.109 8.712-.092 1.58-.108 3.344-.647 4.088-2.179.877-1.897.689-4.053.753-6.088-.042-2.622.148-5.268-.27-7.867-.214-1.577-1.362-3-2.946-3.35C14.441-.16 11.987.05 9.6 0ZM3.375 6.082h2.283c.041 1.99.532 4.283 2.319 5.44.602.49.917.29.773-.408V6.082h2.15v3.293c1.614-.281 2.714-1.811 3.166-3.293h2.15c-.315 1.717-1.44 3.248-2.923 4.15 1.67.813 2.943 2.385 3.424 4.176H14.35c-.461-1.534-1.814-2.838-3.45-2.974v2.974c-2.35.117-4.838-.868-6.098-2.93-1.029-1.596-1.386-3.523-1.427-5.396Z" style="fill-opacity:1;stroke-width:1" />
+			</symbol>
+			<symbol width="20" height="20" viewBox="0 0 20 20" id="ok">
+				<title>Канал РГРТУ в сети Одноклассники</title>
+				<path d="M-398.252-7.928A2.92 2.92 0 0 0-401.164-5V9.146a2.92 2.92 0 0 0 2.912 2.926h14.176a2.92 2.92 0 0 0 2.912-2.926V-5.001a2.92 2.92 0 0 0-2.912-2.927zm7.191 3.008a3.63 3.63 0 1 1 0 7.26 3.63 3.63 0 0 1 0-7.26zm-3.166 7.37a.983.983 0 0 1 .631.217c.01.008.958.72 2.486.721 1.528 0 2.457-.713 2.466-.72a.987.987 0 0 1 1.235 1.54c-.046.036-.917.725-2.37 1.02l2.193 2.175A.987.987 0 0 1-388.98 8.8l-2.13-2.074-1.934 2.06a.984.984 0 0 1-1.396.026.987.987 0 0 1-.026-1.396l2.083-2.176c-1.494-.289-2.401-.995-2.448-1.033a.987.987 0 0 1 .604-1.757zm3.166-5.24a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z" style="stroke-width:1;fill-opacity:1;" transform="translate(401.164 7.928)"/>
+			</symbol>
+			<symbol width="28" height="20" viewBox="0 0 28 20" id="youtube">
+				<title>Канал РГРТУ в Youtube</title>
+				<path d="M11.429 14.286 18.843 10l-7.414-4.286v8.572M27.943 3.1c.186.671.314 1.571.4 2.714.1 1.143.143 2.129.143 2.986l.085 1.2c0 3.129-.228 5.429-.628 6.9-.357 1.286-1.186 2.114-2.472 2.471-.671.186-1.9.315-3.785.4-1.857.1-3.557.143-5.129.143L14.286 20C8.3 20 4.57 19.771 3.1 19.371 1.814 19.014.986 18.186.629 16.9c-.186-.671-.315-1.571-.4-2.714A34.372 34.372 0 0 1 .086 11.2L0 10c0-3.129.229-5.429.629-6.9C.986 1.814 1.814.986 3.1.629 3.771.443 5 .314 6.886.229c1.857-.1 3.557-.143 5.128-.143L14.286 0C20.27 0 24 .229 25.47.629c1.286.357 2.115 1.185 2.472 2.471Z" style="stroke-width:1.42857" />
+			</symbol>
+			<symbol width="20" height="20" viewBox="0 0 20 20" id="telegram">
+				<title>Канал РГРТУ в Telegram</title>
+				<path d="M9.997 0C6.065-.053 2.274 2.474.785 6.108-.77 9.677.035 14.11 2.76 16.896c2.622 2.822 6.942 3.852 10.559 2.534 3.75-1.273 6.514-4.956 6.662-8.917.249-3.85-1.983-7.7-5.433-9.418A9.965 9.965 0 0 0 9.997 0Zm4.079 6.011c.942-.048.31 1.63.355 2.324-.32 2.043-.602 4.1-1.066 6.115-.344 1.046-1.5.338-2.033-.13-.91-.633-1.995-1.21-2.842-1.923-.377-.508 1.278-1.73 1.419-1.882 1.245-1.34 2.216-1.874 2.027-2.182-.172-.28-1.773.947-1.773.947s-2.171 1.539-3.308 2.136c-.588.233-2.503-.339-3.062-.756-.301-.528.72-.742 1.817-1.245 1.355-.576 5.344-2.405 8.114-3.35.211-.016.162-.024.352-.054z" style="fill-opacity:1;stroke-width:1" />
+			</symbol>
+			<symbol width="85" height="20" viewBox="0 0 85 20" id="rutube">
+				<title>Канал РГРТУ в RuTube</title>
+				<path d="M38.376 4.917V.075l-4.555.59v4.252h-1.773v4.007h1.773v10.919h4.555V8.923h3.302V4.918ZM13.481 12.104c1.388-1.12 2.278-2.651 2.278-4.574v-.836c0-3.375-2.736-5.856-6.11-5.856L0 .801l.006 18.941 4.557.036V13.35h4.685l3.053 6.43h5.334ZM11.102 7.3c0 1.344-1.09 2.107-2.434 2.107H4.563V4.859h4.105c1.344 0 2.434.944 2.434 2.289zM64.681 4.838H62.27V0l-4.456.59-.002 19.188h6.87c3.375 0 6.11-2.59 6.11-5.965v-2.865a6.11 6.11 0 0 0-6.11-6.11zm1.744 8.592c0 1.421-.959 2.264-2.38 2.264h-1.76V8.925h1.76c1.421 0 2.38.844 2.38 2.265zM51.42 4.917v8.62c0 1.42-.517 2.38-1.939 2.38h-.07c-1.42 0-1.938-.96-1.938-2.38v-8.62h-4.496v8.949c0 3.375 1.477 6.111 5.965 6.111h.862c4.728 0 6.112-2.736 6.112-6.111V4.917ZM26.078 4.917v8.62c0 1.42-.518 2.38-1.939 2.38h-.07c-1.42 0-1.938-.96-1.938-2.38v-8.62h-4.496v8.949c0 3.375 1.476 6.111 5.965 6.111h.863c4.726 0 6.111-2.736 6.111-6.111V4.917ZM82.197 14.774s-1.315 1.612-3.628 1.432c-1.44-.112-2.295-.845-2.295-2.265v-.495h8.82v-2.558c0-3.291-2.411-6.179-6.513-6.179-4.101 0-6.519 2.742-6.519 6.034v3.076c0 3.294 2.413 6.181 6.514 6.181 4.636 0 6.618-3.233 6.618-3.233zm-5.923-4.729c0-1.387.884-2.222 2.2-2.26h.114c1.37 0 2.295.844 2.295 2.264v.125h-4.609z" />
+			</symbol>
+			<symbol width="20" height="20" viewBox="0 0 20 20" id="dzen">
+				<title>Канал РГРТУ в Дзен</title>
+				<path d="M11.929 11.929C10.357 13.55 10.243 15.57 10.107 20c4.129 0 6.979-.014 8.45-1.443C19.986 17.086 20 14.1 20 10.107c-4.429.143-6.45.25-8.071 1.822M0 10.107c0 3.993.014 6.979 1.443 8.45C2.914 19.986 5.764 20 9.893 20c-.143-4.429-.25-6.45-1.822-8.071C6.45 10.357 4.43 10.243 0 10.107M9.893 0C5.77 0 2.914.014 1.443 1.443.014 2.914 0 5.9 0 9.893c4.429-.143 6.45-.25 8.071-1.822C9.643 6.45 9.757 4.43 9.893 0m2.036 8.071C10.357 6.45 10.243 4.43 10.107 0c4.129 0 6.979.014 8.45 1.443C19.986 2.914 20 5.9 20 9.893c-4.429-.143-6.45-.25-8.071-1.822" style="stroke-width:1;fill-opacity:1" />
+			</symbol>
+			<symbol width="31" height="27" viewBox="0 0 31 27" id="rutube2">
+				<title>Канал РГРТУ в RuTube</title>
+				<path d="M 16.331586,16.406845 H 4.8635307 V 11.810583 H 16.331586 c 0.669848,0 1.135638,0.118242 1.369391,0.324763 0.233759,0.20653 0.378559,0.589552 0.378559,1.149076 v 1.650353 c 0,0.589519 -0.1448,0.972545 -0.378559,1.179052 -0.233753,0.20653 -0.699543,0.294781 -1.369391,0.294781 z M 17.118322,7.4773054 H 0 V 27.133234 H 4.8635307 V 20.73839 h 8.9630083 l 4.252997,6.394844 h 5.44611 L 18.83671,20.708399 c 1.728752,-0.259611 2.504861,-0.796031 3.145214,-1.680415 0.640195,-0.884299 0.961158,-2.29813 0.961158,-4.184986 v -1.473869 c 0,-1.119046 -0.117031,-2.003354 -0.320963,-2.681147 C 22.417925,10.010205 22.069138,9.4206732 21.573768,8.8911338 21.050369,8.3898649 20.467622,8.0368326 19.768059,7.8003129 19.0687,7.5937996 18.194756,7.4755508 17.118322,7.4755508 Z" style="stroke-width:1;fill-opacity:1"></path>
+				<path d="M 27.263702,7.4754523 C 29.327263,7.4754523 31,5.8020239 31,3.7377253 31,1.6734455 29.327263,0 27.263702,0 c -2.06374,0 -3.736478,1.6734455 -3.736478,3.7377253 0,2.0642986 1.672738,3.737727 3.736478,3.737727 z" style="stroke-width:1;fill-opacity:1"></path>
+			</symbol>
+			<!-- symbol width="51.645" height="26.667" viewBox="0 0 38.734 20" id="eye-special">
+				<path d="M19.15.017c-4.233.276-8.448 1.798-12.675 4.584C4.375 5.984 2.194 7.778.554 9.47L0 10.042l.303.327c.423.456 1.764 1.721 2.538 2.402 4.376 3.834 8.972 6.212 13.45 6.956 1.28.212 1.997.273 3.344.273 1.158.003 1.564-.021 2.556-.148 3.044-.39 6.007-1.459 8.957-3.232 2.65-1.592 5.346-3.894 7.35-6.279l.236-.281-.058-.067c-.033-.036-.227-.263-.436-.505-3.361-3.93-7.18-6.775-11.026-8.224A19.545 19.545 0 0 0 21.994.06c-.59-.055-2.26-.079-2.844-.043zm1.274 1.755c1.7.17 3.317.832 4.642 1.897a8.268 8.268 0 0 1 2.22 2.772c.276.557.415.92.567 1.47a8.053 8.053 0 0 1-1.093 6.615c-.33.493-.584.799-1.056 1.27a7.969 7.969 0 0 1-2.272 1.62 8.66 8.66 0 0 1-2.648.82c-.593.09-1.755.1-2.345.015-2.057-.285-3.77-1.144-5.159-2.578-1.277-1.322-2.03-2.914-2.257-4.763-.06-.502-.045-1.564.033-2.057.481-3.114 2.66-5.656 5.72-6.672a8.876 8.876 0 0 1 1.981-.418c.242-.027 1.377-.018 1.667.01z"/>
+				<path d="M19.15 3.803a5.932 5.932 0 0 0-3.131 1.222 7.278 7.278 0 0 0-.932.926 5.86 5.86 0 0 0-.866 1.55c-.239.68-.32 1.215-.296 1.987.021.732.109 1.165.36 1.8.838 2.128 2.974 3.553 5.325 3.556a5.941 5.941 0 0 0 3.64-1.247c.242-.187.733-.684.938-.947.551-.702.93-1.55 1.087-2.433l.018-.103-.127.121c-.43.394-.965.678-1.543.817-.17.043-.345.055-.75.055-.482 0-.558-.01-.833-.085-1.153-.315-2.04-1.195-2.32-2.309-.098-.378-.098-1.122 0-1.47.154-.56.435-1.053.828-1.446a3 3 0 0 1 .863-.618 3.22 3.22 0 0 1 1.289-.342l.269-.018-.206-.133a5.977 5.977 0 0 0-3.613-.883z"/>
+			</symbol -->
+			<symbol id="eye" viewBox="0 0 24 24">
+				<path d="M21.5 10.4C20 8.3 16.8 5 12 5s-8 3.3-9.5 5.4c-.7 1-.7 2.3 0 3.2C4 15.7 7.2 19 12 19s8-3.3 9.5-5.4c.7-1 .7-2.3 0-3.2zM12 17c-2.8 0-5-2.2-5-5s2.2-5 5-5 5 2.2 5 5-2.2 5-5 5z"/>
+				<path d="M13.7 9.5c-.5-.3-1.1-.5-1.7-.5-1.7 0-3 1.3-3 3s1.3 3 3 3 3-1.3 3-3h-3l1.7-2.5z"/>
+			</symbol>
+			<symbol id="max" width="20" height="20" viewBox="0 0 42 42">
+				<path  d="M21.47 41.88c-4.11 0-6.02-.6-9.34-3-2.1 2.7-8.75 4.81-9.04 1.2 0-2.71-.6-5-1.28-7.5C1 29.5.08 26.07.08 21.1.08 9.23 9.82.3 21.36.3c11.55 0 20.6 9.37 20.6 20.91a20.6 20.6 0 0 1-20.49 20.67Zm.17-31.32c-5.62-.29-10 3.6-10.97 9.7-.8 5.05.62 11.2 1.83 11.52.58.14 2.04-1.04 2.95-1.95a10.4 10.4 0 0 0 5.08 1.81 10.7 10.7 0 0 0 11.19-9.97 10.7 10.7 0 0 0-10.08-11.1Z" clip-rule="evenodd"/>
+			</symbol>	
+		</svg><!-- icons -->
+		<script>
+			var navbarEl = document.querySelector('.navbar-nav');
+			if (navbarEl) {
+				/* navbarEl.addEventListener('mousedown', function(event) {
+					if (event.target.closest('.dropdown-menu')) {
+						event.preventDefault();
+						return false;
+					}
+				}, true); */
+
+				var openNavItem = null;
+
+				function handleOpenDropdown(event) {
+					var navItemEl = event.target.closest('.nav-item.dropdown');
+					if (navItemEl && openNavItem !== navItemEl) { // !navItemEl._isOpen) {
+						// navItemEl._isOpen = true;
+						if (openNavItem) {
+							openNavItem.classList.remove('open');
+						}
+						openNavItem = navItemEl;
+						navItemEl.classList.add('open');
+					}
+				}
+
+				navbarEl.addEventListener('mouseover', handleOpenDropdown);
+				navbarEl.addEventListener('focusin', handleOpenDropdown);
+
+				navbarEl.addEventListener('mouseleave', function(event) {
+					if (event.target.matches('.nav-item.dropdown')) { // .classList.contains('nav-item') && event.target.classList.contains('dropdown')) {
+						var navItemEl = event.target;
+						// console.log('mouseleave');
+						if (openNavItem === navItemEl) {
+							// navItemEl._isOpen = false;
+							openNavItem = null;
+							setTimeout(function() {
+								if (openNavItem !== navItemEl) {
+									navItemEl.classList.remove('open');
+								}
+							}, 10);
+						}
+					}
+				}, true);
+				navbarEl.addEventListener('focusout', function(event) {
+					var navItemEl = event.target.closest('.nav-item.dropdown');
+					if (navItemEl) {
+						setTimeout(function() {
+							if (navItemEl !== document.activeElement.closest('.nav-item.dropdown') && openNavItem === navItemEl) { // navItemEl._isOpen) {
+								// navItemEl._isOpen = false;
+								openNavItem = null;
+								navItemEl.classList.remove('open');
+							}
+						}, 10);
+					}
+				});
+			}
+		</script>
+		
+		<!--script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script-->
+		<!--script src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha384-GNFwBvfVxBkLMJpYMOABq3c+d3KnQxudP/mGPkzpZSTYykLBNsZEnG2D9G/X/+7D" crossorigin="anonymous" async></script-->
+<!-- дальше старый код -->		
+		
+		
+		<!-- Yandex.Metrika counter -->
+		<script type="text/javascript">
+			(function (d, w, c) {
+				(w[c] = w[c] || []).push(function() {
+					try {
+						w.yaCounter42338094 = new Ya.Metrika2({
+							id:42338094,
+							clickmap:true,
+							trackLinks:true,
+							accurateTrackBounce:true,
+							webvisor:true
+						});
+					} catch(e) { }
+				});
+
+				var n = d.getElementsByTagName("script")[0],
+					s = d.createElement("script"),
+					f = function () { n.parentNode.insertBefore(s, n); };
+				s.type = "text/javascript";
+				s.async = true;
+				s.src = "https://mc.yandex.ru/metrika/tag.js";
+
+				if (w.opera == "[object Opera]") {
+					d.addEventListener("DOMContentLoaded", f, false);
+				} else { f(); }
+			})(document, window, "yandex_metrika_callbacks2");
+		</script>
+		
+		<!-- Sputnik statistics -->
+		<!--script type="text/javascript">
+		   (function(d, t, p) {
+			var j = d.createElement(t); j.async = true; j.type = "text/javascript";
+				j.src = ("https:" == p ? "https:" : "http:") + "//stat.sputnik.ru/cnt.js";
+				var s = d.getElementsByTagName(t)[0]; s.parentNode.insertBefore(j, s);
+			})(document, "script", document.location.protocol);
+		</script-->
+		
+		<noscript><div><img src="https://mc.yandex.ru/watch/42338094" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+		<!-- /Yandex.Metrika counter -->
+		<script>
+			const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+			const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+		</script>
+		
+	</body>
+</html>
