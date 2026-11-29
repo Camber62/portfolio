@@ -1,11 +1,11 @@
 const dict = {
   en: {
-    metaTitle: "Aleksei Zakharkin — Middle Frontend Engineer",
+    metaTitle: "Aleksei Zakharkin — Frontend Engineer",
     brandName: "Aleksei Zakharkin",
     heroName: "Aleksei<br>Zakharkin",
     momentLine: "Currently at <em>CDO Global</em> — Moodle LMS and product SPAs on React.",
     metaDesc:
-      "Middle frontend engineer: React, TypeScript, 11+ Moodle LMS plugins in production for 10+ corporate clients. Remote from Ryazan.",
+      "Frontend engineer: React, TypeScript, 11+ Moodle LMS plugins in production for 10+ corporate clients. Remote from Ryazan.",
     skip: "Skip to content",
     navWork: "Screens",
     navExp: "Experience",
@@ -100,7 +100,7 @@ const dict = {
     ctaTg: "Write me on Telegram",
     ctaScreens: "See the screens",
     menu: "Menu",
-    heroH1: "Middle Frontend Engineer",
+    heroH1: "Frontend Engineer",
     heroLead:
       "I build React and TypeScript UIs. About 3 years commercial: 11+ Moodle plugins in production for 10+ clients.",
     factExp: "Experience",
@@ -210,7 +210,7 @@ const dict = {
     errRole: "Describe the role and stack.",
     formNote: "The request goes to my email: camber62@mail.ru.",
     closeLead: "Same business day on weekdays. Telegram @camber62.",
-    footerLede: "Middle Frontend Engineer · React · TypeScript · Moodle",
+    footerLede: "Frontend Engineer · React · TypeScript · Moodle",
     contact: "Contact",
     credits: "Photographs via Wikimedia Commons",
     quick: "Quick actions",
@@ -231,11 +231,11 @@ const dict = {
     langChangedEn: "Language: English",
   },
   ru: {
-    metaTitle: "Алексей Захаркин — Middle Frontend-разработчик",
+    metaTitle: "Алексей Захаркин — Frontend-разработчик",
     brandName: "Алексей Захаркин",
     heroName: "Алексей<br>Захаркин",
     metaDesc:
-      "Middle frontend-разработчик: React, TypeScript, 11+ плагинов Moodle LMS в проде у 10+ клиентов. Рязань, удалённо.",
+      "Frontend-разработчик: React, TypeScript, 11+ плагинов Moodle LMS в проде у 10+ клиентов. Рязань, удалённо.",
     skip: "К содержимому",
     navWork: "Экраны",
     navExp: "Опыт",
@@ -331,7 +331,7 @@ const dict = {
     ctaScreens: "Смотреть экраны",
     momentLine: "Сейчас в <em>CDO Global</em> — Moodle LMS и продуктовые SPA на React.",
     menu: "Меню",
-    heroH1: "Middle Frontend-разработчик",
+    heroH1: "Frontend-разработчик",
     heroLead:
       "Делаю React и TypeScript интерфейсы. ~3 года коммерции: 11+ Moodle-плагинов в проде у 10+ клиентов.",
     factExp: "Опыт",
@@ -441,7 +441,7 @@ const dict = {
     errRole: "Опишите роль и стек.",
     formNote: "Заявка придёт мне на почту camber62@mail.ru.",
     closeLead: "В тот же рабочий день по будням. Telegram @camber62.",
-    footerLede: "Middle Frontend-разработчик · React · TypeScript · Moodle",
+    footerLede: "Frontend-разработчик · React · TypeScript · Moodle",
     contact: "Контакты",
     credits: "Фото через Wikimedia Commons",
     quick: "Быстрые действия",
