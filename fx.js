@@ -729,7 +729,8 @@ function contactForm() {
   if (!form) return;
   const note = form.querySelector("[data-contact-note]");
   const btn = form.querySelector('button[type="submit"]');
-  const mailTo = "camber62@mail.ru";
+  // FormSubmit hash (not bare email) — from activation mail
+  const formSubmitId = "05e70b52bc5e275834158a53a57b7554";
   const t = (key, fallback) => {
     const lang = document.documentElement.getAttribute("data-lang") || "ru";
     return dict[lang]?.[key] || dict.ru[key] || fallback;
@@ -739,6 +740,14 @@ function contactForm() {
     note.textContent = text;
     note.classList.toggle("is-ok", state === "ok");
     note.classList.toggle("is-err", state === "err");
+  };
+  const isOk = (res, data) => {
+    if (!res.ok) return false;
+    if (data == null || typeof data !== "object") return true;
+    if ("success" in data) {
+      return data.success === true || data.success === "true";
+    }
+    return true;
   };
 
   form.addEventListener("submit", async (e) => {
@@ -764,13 +773,13 @@ function contactForm() {
     btn.textContent = t("formSending", "Отправляю…");
     setNote(t("formSending", "Отправляю…"), "");
     try {
-      const res = await fetch(`https://formsubmit.co/ajax/${mailTo}`, {
+      const res = await fetch(`https://formsubmit.co/ajax/${formSubmitId}`, {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify(payload),
       });
       const data = await res.json().catch(() => ({}));
-      if (!res.ok || data.success === "false") throw new Error("fail");
+      if (!isOk(res, data)) throw new Error("fail");
       form.reset();
       setNote(t("formOk", "Отправлено — отвечу в тот же рабочий день."), "ok");
     } catch {
