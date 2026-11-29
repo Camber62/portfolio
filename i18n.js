@@ -505,10 +505,23 @@ function apply(lang) {
   const desc = document.querySelector('meta[name="description"]');
   const ogTitle = document.querySelector('meta[property="og:title"]');
   const ogDesc = document.querySelector('meta[property="og:description"]');
+  const ogLocale = document.querySelector('meta[property="og:locale"]');
+  const twTitle = document.querySelector('meta[name="twitter:title"]');
+  const twDesc = document.querySelector('meta[name="twitter:description"]');
+  const canonical = document.querySelector('link[rel="canonical"]');
   if (title) title.textContent = pack.metaTitle;
   if (desc) desc.setAttribute("content", pack.metaDesc);
   if (ogTitle) ogTitle.setAttribute("content", pack.metaTitle);
   if (ogDesc) ogDesc.setAttribute("content", pack.metaDesc);
+  if (ogLocale) ogLocale.setAttribute("content", lang === "en" ? "en_US" : "ru_RU");
+  if (twTitle) twTitle.setAttribute("content", pack.metaTitle);
+  if (twDesc) twDesc.setAttribute("content", pack.metaDesc);
+  if (canonical) {
+    const href = new URL("https://camber-family.online/");
+    href.searchParams.set("lang", lang);
+    canonical.setAttribute("href", href.toString());
+  }
+  document.documentElement.setAttribute("lang", lang);
 
   document.querySelectorAll("[data-lang-option]").forEach((btn) => {
     const on = btn.getAttribute("data-lang-option") === lang;

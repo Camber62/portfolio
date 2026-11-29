@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://camber-family.online/sitemap.xml
