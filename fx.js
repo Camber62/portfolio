@@ -729,7 +729,6 @@ function contactForm() {
   if (!form) return;
   const note = form.querySelector("[data-contact-note]");
   const btn = form.querySelector('button[type="submit"]');
-  const endpoint = form.getAttribute("action") || "/api/contact";
   const mailTo = "camber62@mail.ru";
   const t = (key, fallback) => {
     const lang = document.documentElement.getAttribute("data-lang") || "ru";
@@ -741,16 +740,6 @@ function contactForm() {
     note.classList.toggle("is-ok", state === "ok");
     note.classList.toggle("is-err", state === "err");
   };
-  const postJson = (url, payload) =>
-    fetch(url, {
-      method: "POST",
-      headers: { "Content-Type": "application/json", Accept: "application/json" },
-      body: JSON.stringify(payload),
-    }).then(async (res) => {
-      const data = await res.json().catch(() => ({}));
-      if (!res.ok || data.ok === false) throw new Error("fail");
-      return data;
-    });
 
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
@@ -759,9 +748,11 @@ function contactForm() {
     const payload = {
       name: String(fd.get("name") || "").trim(),
       email: String(fd.get("email") || "").trim(),
-      phone: String(fd.get("phone") || "").trim(),
-      company: String(fd.get("company") || "").trim(),
+      phone: String(fd.get("phone") || "").trim() || "—",
+      company: String(fd.get("company") || "").trim() || "—",
       website: String(fd.get("website") || "").trim(),
+      _subject: "Portfolio · camber-family.online",
+      _template: "table",
     };
     if (payload.website) {
       setNote(t("formOk", "Отправлено — отвечу в тот же рабочий день."), "ok");
@@ -773,19 +764,13 @@ function contactForm() {
     btn.textContent = t("formSending", "Отправляю…");
     setNote(t("formSending", "Отправляю…"), "");
     try {
-      const emailPayload = {
-        name: payload.name,
-        email: payload.email,
-        phone: payload.phone || "—",
-        company: payload.company || "—",
-        _subject: "Portfolio · camber-family.online",
-        _template: "table",
-      };
-      const results = await Promise.allSettled([
-        postJson(endpoint, payload),
-        postJson(`https://formsubmit.co/ajax/${mailTo}`, emailPayload),
-      ]);
-      if (!results.some((r) => r.status === "fulfilled")) throw new Error("fail");
+      const res = await fetch(`https://formsubmit.co/ajax/${mailTo}`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify(payload),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || data.success === "false") throw new Error("fail");
       form.reset();
       setNote(t("formOk", "Отправлено — отвечу в тот же рабочий день."), "ok");
     } catch {
