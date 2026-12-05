@@ -360,8 +360,9 @@ img { max-width: 100%; display: block; }
 }
 .exhibit--photo img {
   width: 100%;
+  height: auto;
   margin-left: 0;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 8 / 11;
   object-position: 50% 58%;
 }
 .exhibit figcaption {
@@ -385,7 +386,8 @@ img { max-width: 100%; display: block; }
     aspect-ratio: 16 / 11;
   }
   .exhibit--photo img {
-    aspect-ratio: 4 / 5;
+    aspect-ratio: 8 / 11;
+    height: auto;
   }
 }
 
@@ -806,7 +808,8 @@ img { max-width: 100%; display: block; }
   transition: scale 0.8s var(--ease), translate 0.5s var(--ease);
 }
 .exhibit--photo img {
-  aspect-ratio: 4 / 5;
+  height: auto;
+  aspect-ratio: 8 / 11;
   object-position: 50% 58%;
   scale: 1.02;
 }
