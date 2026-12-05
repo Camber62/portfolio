@@ -447,7 +447,7 @@ img { max-width: 100%; display: block; }
   overflow: hidden;
   height: 1.05em;
   vertical-align: bottom;
-  width: 0.68em;
+  width: 0.82em;
   text-align: center;
 }
 .score__reel-track {
@@ -478,13 +478,13 @@ img { max-width: 100%; display: block; }
 .score__code-cell {
   display: inline-block;
   overflow: hidden;
-  width: 0.72em;
+  width: 0.9em;
   height: 1.05em;
   text-align: center;
   vertical-align: bottom;
 }
 .score__code-cell.is-wide {
-  width: 1.15em;
+  width: 1.38em;
 }
 .score__code-track {
   display: flex;
