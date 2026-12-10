@@ -56,9 +56,11 @@ const dict = {
     job1a: "Built AI plugins for Moodle LMS",
     job1b: "Client of 11+ standalone React plugins for Moodle LMS, running in production for 10+ corporate clients",
     job1c: "Integrated the client with the backend: Moodle LMS and AI APIs, generation from course materials, questions and dialog in the attempt, writing the result back into the course",
-    job1d: "React, TypeScript, FSD; TanStack Query, Zustand / Redux Toolkit; light PHP",
+    job1e: "Built interactive charts and data visualizations with D3.js",
+    job1d: "React, TypeScript, FSD; TanStack Query, Zustand / Redux Toolkit; D3.js; light PHP",
     job1c1: "Moodle",
     job1c2: "AI",
+    job1c3: "D3",
     job1c4: "Plugins",
     job2Tag: "SIB",
     job2Role: "Lead engineer, telecom network installation and maintenance",
@@ -192,7 +194,7 @@ const dict = {
     faq1p: "Ryazan, remote. Looking for a frontend role on a product team.",
     faq2h: "Stack",
     faq2p:
-      "React, TypeScript, TanStack Query, Zustand, Redux Toolkit, Next.js, Lexical, Jest, RTL. REST and WebSocket to PHP, Python and Go. Light PHP — the Moodle plugin backend was on it.",
+      "React, TypeScript, TanStack Query, Zustand, Redux Toolkit, Next.js, Lexical, D3.js, Jest, RTL. REST and WebSocket to PHP, Python and Go. Light PHP — the Moodle plugin backend was on it.",
     faq3h: "What I don’t do",
     faq3p:
       "I don’t lead UI/UX design. English is A1 — English-only stakeholder calls need a teammate. Backend lead (Go/Python) is not my role.",
@@ -296,9 +298,11 @@ const dict = {
     job1a: "Разрабатывал ИИ-плагины для Moodle LMS",
     job1b: "Клиентская часть 11+ автономных React-плагинов для LMS Moodle успешно запущена в прод у 10+ корпоративных клиентов",
     job1c: "Интегрировал клиент вместе с бэкендом: API Moodle LMS и сервис ИИ, генерация по материалам курса, вопросы и диалог в попытке, запись результата в курс",
-    job1d: "React, TypeScript, FSD; TanStack Query, Zustand / Redux Toolkit; точечно PHP",
+    job1e: "Делал интерактивные графики и визуализации данных на D3.js",
+    job1d: "React, TypeScript, FSD; TanStack Query, Zustand / Redux Toolkit; D3.js; точечно PHP",
     job1c1: "Moodle",
     job1c2: "ИИ",
+    job1c3: "D3",
     job1c4: "Плагины",
     job2Tag: "SIB",
     job2Role: "Ведущий инженер по монтажу и обслуживанию сетей связи и оборудования",
@@ -433,7 +437,7 @@ const dict = {
     faq1p: "Рязань, удалённо. Ищу frontend-роль в продукте.",
     faq2h: "Стек",
     faq2p:
-      "React, TypeScript, TanStack Query, Zustand, Redux Toolkit, Next.js, Lexical, Jest, RTL. REST и WebSocket к PHP, Python и Go. PHP — немного, бэк Moodle-плагинов был на нём.",
+      "React, TypeScript, TanStack Query, Zustand, Redux Toolkit, Next.js, Lexical, D3.js, Jest, RTL. REST и WebSocket к PHP, Python и Go. PHP — немного, бэк Moodle-плагинов был на нём.",
     faq3h: "Чем не занимаюсь",
     faq3p:
       "Не веду UI/UX дизайн. Английский A1 — для англоязычных стейкхолдер-коллов нужен напарник. Backend lead (Go/Python) — не моя роль.",
