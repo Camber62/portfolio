@@ -339,7 +339,7 @@ function workDeck() {
 
   const projectIds = [...byProject.keys()].sort((a, b) => a - b);
   const projectCount = projectIds.length;
-  const frameKeys = ["workFrame1", "workFrame2", "workFrame3", "workFrame4"];
+  const frameKeys = ["workFrame1", "workFrame2", "workFrame3", "workFrame4", "workFrame5"];
   let project = projectIds[0] ?? 0;
   let shot = 0;
   let prevKey = `${project}:0`;
