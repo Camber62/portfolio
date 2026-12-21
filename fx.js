@@ -1,5 +1,5 @@
 /** Motion + lightbox — no pixel dude */
-import { dict } from "./i18n.js";
+import { dict } from "./i18n.js?v=build71";
 
 const reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
 const fineHover = window.matchMedia("(hover: hover) and (pointer: fine)");
@@ -23,24 +23,32 @@ function ready() {
 function lightbox() {
   const box = document.querySelector("[data-lightbox]");
   const img = box?.querySelector("img");
+  const closeBtn = box?.querySelector("[data-lightbox-close]");
   if (!box || !img) return;
+  let trigger;
   const close = () => {
     box.hidden = true;
     img.removeAttribute("src");
+    trigger?.focus({ preventScroll: true });
   };
   document.querySelectorAll("[data-zoom]").forEach((el) => {
     el.addEventListener("click", () => {
-      img.src = el.currentSrc || el.src;
-      img.alt = el.alt || "";
+      const source = el.querySelector("img") || el;
+      trigger = el;
+      img.src = source.currentSrc || source.src;
+      img.alt = source.alt || "";
       box.hidden = false;
+      closeBtn?.focus({ preventScroll: true });
     });
   });
-  box.querySelector("[data-lightbox-close]")?.addEventListener("click", close);
+  closeBtn?.addEventListener("click", close);
   box.addEventListener("click", (e) => {
     if (e.target === box) close();
   });
   window.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && !box.hidden) close();
+    if (box.hidden) return;
+    if (e.key === "Escape") close();
+    if (e.key === "Tab") e.preventDefault();
   });
 }
 
@@ -111,9 +119,44 @@ function navCurrent() {
   document.querySelectorAll("main > section[id]").forEach((s) => io.observe(s));
 }
 
+function stackDecode() {
+  const glyphs = "01<>/{}#_+=*";
+  document.querySelectorAll("#stack .logo-grid li").forEach((cell) => {
+    const label = cell.querySelector("span");
+    const text = label.textContent;
+    const overlay = document.createElement("span");
+    overlay.setAttribute("aria-hidden", "true");
+    let timer;
+
+    const stop = () => {
+      clearInterval(timer);
+      overlay.remove();
+    };
+
+    cell.addEventListener("pointerenter", (e) => {
+      if (e.pointerType === "touch" || !fineHover.matches || reduce.matches) return;
+      stop();
+      let frame = 0;
+      const tick = () => {
+        if (frame === 10 || reduce.matches) return stop();
+        const revealed = Math.floor(text.length * frame / 10);
+        overlay.textContent = text.slice(0, revealed) + text.slice(revealed).replace(
+          /\S/g, () => glyphs[Math.floor(Math.random() * glyphs.length)]
+        );
+        frame++;
+      };
+      tick();
+      label.append(overlay);
+      timer = setInterval(tick, 45);
+    });
+    cell.addEventListener("pointerleave", stop);
+    cell.addEventListener("pointercancel", stop);
+  });
+}
+
 function shotHover() {
   if (!fineHover.matches || reduce.matches) return;
-  document.querySelectorAll(".shot, .exhibit, .work-deck__shot").forEach((f) => {
+  document.querySelectorAll(".shot, .exhibit").forEach((f) => {
     const tag = Object.assign(document.createElement("span"), {
       className: "shot__tag",
       textContent: "↗",
@@ -311,167 +354,6 @@ function expTrack() {
   window.addEventListener("scroll", onScroll, { passive: true });
   window.addEventListener("resize", onScroll);
   pick();
-}
-
-function workDeck() {
-  const root = document.querySelector("[data-work-deck]");
-  if (!root) return;
-  const shots = [...root.querySelectorAll("[data-work-shot]")];
-  const panels = [...root.querySelectorAll("[data-work-panel]")];
-  const nodes = [...root.querySelectorAll("[data-work-node]")];
-  const idx = root.querySelector("[data-work-idx]");
-  const total = root.querySelector("[data-work-total]");
-  const frame = root.querySelector("[data-work-frame]");
-  const film = root.querySelector("[data-work-film]");
-  const prevBtn = root.querySelector("[data-work-prev]");
-  const nextBtn = root.querySelector("[data-work-next]");
-  if (!shots.length) return;
-
-  const byProject = new Map();
-  shots.forEach((el) => {
-    const p = Number(el.dataset.workProject) || 0;
-    if (!byProject.has(p)) byProject.set(p, []);
-    byProject.get(p).push(el);
-  });
-  byProject.forEach((list) =>
-    list.sort((a, b) => (Number(a.dataset.workShot) || 0) - (Number(b.dataset.workShot) || 0))
-  );
-
-  const projectIds = [...byProject.keys()].sort((a, b) => a - b);
-  const projectCount = projectIds.length;
-  const frameKeys = ["workFrame1", "workFrame2", "workFrame3", "workFrame4", "workFrame5"];
-  let project = projectIds[0] ?? 0;
-  let shot = 0;
-  let prevKey = `${project}:0`;
-
-  const projectShots = (p) => byProject.get(p) || [];
-  const wrapProject = (p) => {
-    const i = projectIds.includes(p) ? projectIds.indexOf(p) : Number(p) || 0;
-    const n = ((i % projectCount) + projectCount) % projectCount;
-    return projectIds[n];
-  };
-  const shiftProject = (delta) => {
-    const i = projectIds.indexOf(project);
-    return projectIds[((i + delta) % projectCount + projectCount) % projectCount];
-  };
-  const frameLabel = (p) => {
-    const lang = document.documentElement.dataset.lang || "ru";
-    const key = frameKeys[projectIds.indexOf(p)] || frameKeys[0];
-    return dict[lang]?.[key] || dict.ru[key] || "";
-  };
-
-  const paintFilm = () => {
-    if (!film) return;
-    const list = projectShots(project);
-    film.innerHTML = "";
-    list.forEach((el, i) => {
-      const img = el.querySelector("img");
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "work-deck__thumb" + (i === shot ? " is-on" : "");
-      btn.setAttribute("role", "tab");
-      btn.setAttribute("aria-selected", i === shot ? "true" : "false");
-      btn.setAttribute("aria-label", String(i + 1).padStart(2, "0"));
-      btn.dataset.workThumb = String(i);
-      if (img) {
-        const thumb = document.createElement("img");
-        thumb.src = img.currentSrc || img.src;
-        thumb.alt = "";
-        thumb.loading = "lazy";
-        btn.appendChild(thumb);
-      }
-      btn.addEventListener("click", () => paint(project, i));
-      film.appendChild(btn);
-    });
-  };
-
-  const paint = (p, s) => {
-    project = wrapProject(p);
-    const nextList = projectShots(project);
-    if (!nextList.length) return;
-    shot = ((s % nextList.length) + nextList.length) % nextList.length;
-    const key = `${project}:${shot}`;
-    const [prevP, prevS] = prevKey.split(":").map(Number);
-
-    shots.forEach((el) => {
-      const ep = Number(el.dataset.workProject) || 0;
-      const es = Number(el.dataset.workShot) || 0;
-      const active = ep === project && es === shot;
-      const exiting = ep === prevP && es === prevS && !active;
-      el.classList.toggle("is-exit", exiting);
-      el.classList.toggle("is-active", active);
-      if (!active && !exiting) el.classList.remove("is-exit");
-    });
-
-    panels.forEach((el, i) => {
-      el.classList.toggle("is-exit", i === prevP && i !== project);
-      el.classList.toggle("is-active", i === project);
-      if (i !== prevP && i !== project) el.classList.remove("is-exit");
-    });
-
-    nodes.forEach((d, i) => {
-      const on = i === project;
-      d.classList.toggle("is-on", on);
-      d.setAttribute("aria-selected", on ? "true" : "false");
-    });
-
-    if (idx) idx.textContent = String(shot + 1).padStart(2, "0");
-    if (total) total.textContent = String(nextList.length).padStart(2, "0");
-    if (frame) {
-      const dictKey = frameKeys[projectIds.indexOf(project)] || frameKeys[0];
-      frame.dataset.i18n = dictKey;
-      frame.textContent = frameLabel(project);
-    }
-
-    if (prevP !== project) paintFilm();
-    else if (film) {
-      [...film.querySelectorAll("[data-work-thumb]")].forEach((btn, i) => {
-        const on = i === shot;
-        btn.classList.toggle("is-on", on);
-        btn.setAttribute("aria-selected", on ? "true" : "false");
-      });
-    }
-
-    prevKey = key;
-  };
-
-  paintFilm();
-  paint(project, 0);
-
-  nodes.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      paint(Number(btn.dataset.workNode) || 0, 0);
-    });
-  });
-  if (prevBtn)
-    prevBtn.addEventListener("click", () => {
-      if (shot <= 0) {
-        const prevP = shiftProject(-1);
-        paint(prevP, projectShots(prevP).length - 1);
-      } else paint(project, shot - 1);
-    });
-  if (nextBtn)
-    nextBtn.addEventListener("click", () => {
-      const list = projectShots(project);
-      if (shot >= list.length - 1) paint(shiftProject(1), 0);
-      else paint(project, shot + 1);
-    });
-
-  root.addEventListener("keydown", (e) => {
-    if (e.target.matches("input, textarea, select, [contenteditable]")) return;
-    if (e.key === "ArrowLeft") {
-      e.preventDefault();
-      prevBtn?.click();
-    }
-    if (e.key === "ArrowRight") {
-      e.preventDefault();
-      nextBtn?.click();
-    }
-  });
-
-  document.addEventListener("langchange", () => {
-    if (frame) frame.textContent = frameLabel(project);
-  });
 }
 
 function chips() {
@@ -800,10 +682,10 @@ enter();
 reveals();
 navCurrent();
 shotHover();
+stackDecode();
 deliveryReel();
 eduReel();
 expTrack();
-workDeck();
 chips();
 scoreCounters();
 contactForm();

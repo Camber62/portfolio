@@ -49,7 +49,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Onest:wght@400;500;600;700;800&family=Unbounded:wght@700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=build62">
+<link rel="stylesheet" href="site.css?v=build68">
 <script>document.documentElement.classList.add("js");</script>
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
@@ -75,7 +75,7 @@
     <a href="#experience" data-i18n="navExp">Опыт</a>
     <a href="#stack" data-i18n="navStack">Стек</a>
     <a href="#tools" data-i18n="navTools">Инструменты</a>
-    <a href="#screens" data-i18n="navWork">Экраны</a>
+    <a href="#screens" data-i18n="navWork">Портфолио</a>
     <a href="#contact" data-i18n="navHire">Контакт</a>
   </nav>
   <div class="top__end">
@@ -428,113 +428,80 @@
     </div>
   </section>
 
-  <!-- 5. Screens — project tabs + shot filmstrip -->
-  <section class="work" id="screens" aria-labelledby="work-h">
+  <!-- 5. Screens — gallery -->
+  <section class="section work" id="screens" aria-labelledby="work-h">
     <div class="grid">
       <p class="mono label">// 06 · screens</p>
       <div class="build__head">
-        <h2 id="work-h" data-i18n="workH">Экраны</h2>
-        <p class="lead" data-i18n="workP">Скрины Moodle-плагинов и SPA из продакшена CDO Global.</p>
+        <h2 id="work-h" data-i18n="workH">Портфолио</h2>
+        <p class="lead" data-i18n="workP">Плагины для Moodle, сайты и веб-сервисы.</p>
       </div>
-      <div class="work-deck" data-work-deck tabindex="0">
-        <div class="work-deck__copy">
-          <div class="work-deck__top">
-            <p class="mono work-deck__idx"><b data-work-idx>01</b> / <span data-work-total>03</span></p>
-            <div class="work-deck__switch" role="group" data-i18n-aria="workSwitch" aria-label="Переключение экранов">
-              <button type="button" class="work-deck__arrow" data-work-prev aria-label="Назад" data-i18n-aria="workPrev">←</button>
-              <button type="button" class="work-deck__arrow" data-work-next aria-label="Вперёд" data-i18n-aria="workNext">→</button>
-            </div>
+      <div class="work-grid">
+        <article class="work-project">
+          <header class="work-project__info">
+            <span class="mono" data-i18n="workSite">Сайт</span>
+            <h3 data-i18n="workStep5">Моторум</h3>
+            <p data-i18n="workBlurb5">На сайте автосервиса можно выбрать услугу и записаться на ремонт.</p>
+          </header>
+          <button type="button" class="work-shot" data-zoom>
+            <img src="assets/img/screens/motorum/01.jpg" width="1440" height="900" alt="Главный экран автосервиса «Моторум»" loading="lazy" data-i18n-alt="workAlt5a">
+          </button>
+        </article>
+        <article class="work-project">
+          <header class="work-project__info">
+            <span class="mono">React SPA</span>
+            <h3 data-i18n="workStep3">Конструктор компетенций</h3>
+            <p data-i18n="workBlurb3">Преподаватель видит, какие компетенции охватывает каждая программа.</p>
+          </header>
+          <button type="button" class="work-shot" data-zoom>
+            <img src="assets/img/screens/competence/01.jpg" width="1600" height="938" alt="Программы конструктора компетенций" loading="lazy" data-i18n-alt="workAlt3a">
+          </button>
+        </article>
+        <article class="work-project work-project--plugin">
+          <header class="work-project__info">
+            <span class="mono" data-i18n="workPlugin">Плагин Moodle</span>
+            <h3 data-i18n="workStep1">Дизайнер презентаций</h3>
+            <p data-i18n="workBlurb1">Преподаватель выбирает стиль и создаёт слайды из материалов курса.</p>
+          </header>
+          <button type="button" class="work-shot" data-zoom>
+            <img src="assets/img/screens/presentation/01.jpg" width="1600" height="891" alt="Домашний экран дизайнера презентаций" loading="lazy" data-i18n-alt="workAlt1a">
+          </button>
+        </article>
+        <article class="work-project work-project--plugin">
+          <header class="work-project__info">
+            <span class="mono" data-i18n="workPlugin">Плагин Moodle</span>
+            <h3 data-i18n="workStep2">Конструктор ФОС</h3>
+            <p data-i18n="workBlurb2">ИИ составляет задания для проверки знаний. Их можно выгрузить в Moodle.</p>
+          </header>
+          <button type="button" class="work-shot" data-zoom>
+            <img src="assets/img/screens/fos/03.jpg" width="1280" height="690" alt="Задания конструктора ФОС" loading="lazy" data-i18n-alt="workAlt2c">
+          </button>
+        </article>
+        <article class="work-project work-project--plugin">
+          <header class="work-project__info">
+            <span class="mono" data-i18n="workPlugin">Плагин Moodle</span>
+            <h3 data-i18n="workStep4">Конструктор диалогов</h3>
+            <p data-i18n="workBlurb4">Преподаватель настраивает вопросы и ветки диалога для устного экзамена.</p>
+          </header>
+          <button type="button" class="work-shot" data-zoom>
+            <img src="assets/img/screens/chat/03.jpg" width="1600" height="803" alt="Попытка диалога" loading="lazy" data-i18n-alt="workAlt4c">
+          </button>
+        </article>
+        <article class="work-project work-project--featured">
+          <header class="work-project__info">
+            <span class="mono" data-i18n="workService">Веб-сервис</span>
+            <h3 data-i18n="workStep6">Раздача</h3>
+            <p data-i18n="workBlurb6a">Из расшифровки созвона сервис собирает краткие итоги и список задач.</p>
+          </header>
+          <div class="work-series">
+            <button type="button" class="work-shot" data-zoom>
+              <img src="assets/img/screens/razdacha/01.jpg" width="1024" height="730" alt="Поле для расшифровки встречи" loading="lazy" data-i18n-alt="workAlt6a">
+            </button>
+            <button type="button" class="work-shot" data-zoom>
+              <img src="assets/img/screens/razdacha/03.jpg" width="1024" height="555" alt="Три задачи Анны со статусами и сроками" loading="lazy" data-i18n-alt="workAlt6c">
+            </button>
           </div>
-          <div class="work-deck__panels" aria-live="polite">
-            <article class="work-deck__panel is-active" data-work-panel="0">
-              <h3 data-i18n="workStep1">Дизайнер презентаций</h3>
-              <p data-i18n="workBlurb1">Стили, структура и генерация слайдов в корпоративном LMS.</p>
-            </article>
-            <article class="work-deck__panel" data-work-panel="1">
-              <h3 data-i18n="workStep2">Конструктор ФОС</h3>
-              <p data-i18n="workBlurb2">ИИ-сборка фондов оценочных средств: параметры, задания, экспорт в Moodle.</p>
-            </article>
-            <article class="work-deck__panel" data-work-panel="2">
-              <h3 data-i18n="workStep3">Конструктор компетенций</h3>
-              <p data-i18n="workBlurb3">Программы, индикаторы и статистика — дерево компетенций в SPA.</p>
-            </article>
-            <article class="work-deck__panel" data-work-panel="3">
-              <h3 data-i18n="workStep4">Конструктор диалогов</h3>
-              <p data-i18n="workBlurb4">Сценарии устной оценки: вопросы, ветки и realtime-аудио в попытке.</p>
-            </article>
-            <article class="work-deck__panel" data-work-panel="4">
-              <h3 data-i18n="workStep5">Моторум</h3>
-              <p data-i18n="workBlurb5">Лендинг автосервиса: cinema-hero, услуги, место и запись.</p>
-            </article>
-          </div>
-          <ol class="work-deck__tabs" role="tablist" data-i18n-aria="workTabs" aria-label="Плагины">
-            <li role="presentation"><button type="button" role="tab" data-work-node="0" class="is-on" aria-selected="true"><span class="mono">01</span><span data-i18n="workStep1">Дизайнер презентаций</span></button></li>
-            <li role="presentation"><button type="button" role="tab" data-work-node="1" aria-selected="false"><span class="mono">02</span><span data-i18n="workStep2">Конструктор ФОС</span></button></li>
-            <li role="presentation"><button type="button" role="tab" data-work-node="2" aria-selected="false"><span class="mono">03</span><span data-i18n="workStep3">Конструктор компетенций</span></button></li>
-            <li role="presentation"><button type="button" role="tab" data-work-node="3" aria-selected="false"><span class="mono">04</span><span data-i18n="workStep4">Конструктор диалогов</span></button></li>
-            <li role="presentation"><button type="button" role="tab" data-work-node="4" aria-selected="false"><span class="mono">05</span><span data-i18n="workStep5">Моторум</span></button></li>
-          </ol>
-          <p class="mono work-deck__hint" data-i18n="workHint">Стрелки листают экраны проекта · клик — крупно</p>
-        </div>
-        <div class="work-deck__stage">
-          <div class="app-frame">
-            <div class="app-frame__bar" aria-hidden="true">
-              <i></i><i></i><i></i>
-              <span class="mono" data-work-frame data-i18n="workFrame">cdo · presentation</span>
-            </div>
-            <div class="work-deck__viewport" role="tabpanel">
-              <figure class="work-deck__shot is-active" data-work-project="0" data-work-shot="0">
-                <img src="assets/img/screens/presentation/01.jpg" width="1600" height="891" alt="Домашний экран дизайнера презентаций" loading="eager" style="object-position:center top" data-zoom data-i18n-alt="workAlt1a">
-              </figure>
-              <figure class="work-deck__shot" data-work-project="0" data-work-shot="1">
-                <img src="assets/img/screens/presentation/02.jpg" width="1600" height="893" alt="Стили дизайнера презентаций" loading="lazy" style="object-position:center top" data-zoom data-i18n-alt="workAlt1b">
-              </figure>
-              <figure class="work-deck__shot" data-work-project="0" data-work-shot="2">
-                <img src="assets/img/screens/presentation/03.jpg" width="1600" height="712" alt="Генерация слайдов" loading="lazy" style="object-position:center top" data-zoom data-i18n-alt="workAlt1c">
-              </figure>
-              <figure class="work-deck__shot" data-work-project="1" data-work-shot="0">
-                <img src="assets/img/screens/fos/01.jpg" width="1280" height="684" alt="История конструктора ФОС" loading="lazy" style="object-position:center top" data-zoom data-i18n-alt="workAlt2a">
-              </figure>
-              <figure class="work-deck__shot" data-work-project="1" data-work-shot="1">
-                <img src="assets/img/screens/fos/02.jpg" width="1280" height="749" alt="Визард конструктора ФОС" loading="lazy" style="object-position:center top" data-zoom data-i18n-alt="workAlt2b">
-              </figure>
-              <figure class="work-deck__shot" data-work-project="1" data-work-shot="2">
-                <img src="assets/img/screens/fos/03.jpg" width="1280" height="690" alt="Задания конструктора ФОС" loading="lazy" style="object-position:center top" data-zoom data-i18n-alt="workAlt2c">
-              </figure>
-              <figure class="work-deck__shot" data-work-project="2" data-work-shot="0">
-                <img src="assets/img/screens/competence/01.jpg" width="1600" height="938" alt="Программы конструктора компетенций" loading="lazy" style="object-position:center top" data-zoom data-i18n-alt="workAlt3a">
-              </figure>
-              <figure class="work-deck__shot" data-work-project="2" data-work-shot="1">
-                <img src="assets/img/screens/competence/02.jpg" width="1600" height="924" alt="Дерево компетенций" loading="lazy" style="object-position:center top" data-zoom data-i18n-alt="workAlt3b">
-              </figure>
-              <figure class="work-deck__shot" data-work-project="2" data-work-shot="2">
-                <img src="assets/img/screens/competence/03.jpg" width="1600" height="936" alt="Статистика компетенций" loading="lazy" style="object-position:center top" data-zoom data-i18n-alt="workAlt3c">
-              </figure>
-              <figure class="work-deck__shot" data-work-project="3" data-work-shot="0">
-                <img src="assets/img/screens/chat/01.jpg" width="1600" height="801" alt="Домашний экран конструктора диалогов" loading="lazy" style="object-position:center top" data-zoom data-i18n-alt="workAlt4a">
-              </figure>
-              <figure class="work-deck__shot" data-work-project="3" data-work-shot="1">
-                <img src="assets/img/screens/chat/02.jpg" width="1600" height="802" alt="Сценарий диалога" loading="lazy" style="object-position:center top" data-zoom data-i18n-alt="workAlt4b">
-              </figure>
-              <figure class="work-deck__shot" data-work-project="3" data-work-shot="2">
-                <img src="assets/img/screens/chat/03.jpg" width="1600" height="803" alt="Попытка диалога" loading="lazy" style="object-position:center top" data-zoom data-i18n-alt="workAlt4c">
-              </figure>
-              <figure class="work-deck__shot" data-work-project="4" data-work-shot="0">
-                <img src="assets/img/screens/motorum/01.jpg" width="1440" height="900" alt="Hero лендинга Моторум" loading="lazy" style="object-position:center top" data-zoom data-i18n-alt="workAlt5a">
-              </figure>
-              <figure class="work-deck__shot" data-work-project="4" data-work-shot="1">
-                <img src="assets/img/screens/motorum/02.jpg" width="1440" height="900" alt="Услуги Моторум" loading="lazy" style="object-position:center top" data-zoom data-i18n-alt="workAlt5b">
-              </figure>
-              <figure class="work-deck__shot" data-work-project="4" data-work-shot="2">
-                <img src="assets/img/screens/motorum/03.jpg" width="1440" height="900" alt="Место и бокс Моторум" loading="lazy" style="object-position:center top" data-zoom data-i18n-alt="workAlt5c">
-              </figure>
-              <figure class="work-deck__shot" data-work-project="4" data-work-shot="3">
-                <img src="assets/img/screens/motorum/04.jpg" width="1440" height="900" alt="Запись в Моторум" loading="lazy" style="object-position:center top" data-zoom data-i18n-alt="workAlt5d">
-              </figure>
-            </div>
-            <div class="work-deck__film" data-work-film role="tablist" aria-label="Экраны проекта"></div>
-          </div>
-        </div>
+        </article>
       </div>
     </div>
   </section>
@@ -604,7 +571,7 @@
   <img alt="">
 </div>
 
-<script type="module" src="i18n.js?v=build69"></script>
-<script type="module" src="fx.js?v=build49"></script>
+<script type="module" src="i18n.js?v=build71"></script>
+<script type="module" src="fx.js?v=build55"></script>
 </body>
 </html>
