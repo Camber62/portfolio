@@ -49,7 +49,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Onest:wght@400;500;600;700;800&family=Unbounded:wght@700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=build68">
+<link rel="stylesheet" href="site.css?v=build80">
 <script>document.documentElement.classList.add("js");</script>
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
@@ -434,10 +434,29 @@
       <p class="mono label">// 06 · screens</p>
       <div class="build__head">
         <h2 id="work-h" data-i18n="workH">Портфолио</h2>
-        <p class="lead" data-i18n="workP">Плагины для Moodle, сайты и веб-сервисы.</p>
       </div>
-      <div class="work-grid">
-        <article class="work-project">
+      <div class="work-deck">
+        <div class="work-copy" hidden>
+          <p class="work-copy__meta mono"><span data-work-num>01</span> / <span data-work-total>10</span> <i></i> <span data-work-kind>Веб-сервис</span></p>
+          <h3 data-work-title>Раздача</h3>
+          <p data-work-blurb>Из расшифровки созвона сервис собирает краткие итоги и список задач.</p>
+          <div class="work-copy__nav">
+            <button type="button" data-step="-1" aria-label="Предыдущий проект" data-i18n-aria="workPrev">←</button>
+            <button type="button" data-step="1" aria-label="Следующий проект" data-i18n-aria="workNext">→</button>
+          </div>
+        </div>
+        <div class="work-stack" aria-live="polite">
+        <article class="work-project work-project--featured" data-category="app">
+          <header class="work-project__info">
+            <span class="mono" data-i18n="workService">Веб-сервис</span>
+            <h3 data-i18n="workStep6">Раздача</h3>
+            <p data-i18n="workBlurb6a">Из расшифровки созвона сервис собирает краткие итоги и список задач.</p>
+          </header>
+          <button type="button" class="work-shot" data-zoom>
+            <img src="assets/img/screens/razdacha/03.jpg" width="1024" height="555" alt="Три задачи Анны со статусами и сроками" loading="lazy" data-i18n-alt="workAlt6c">
+          </button>
+        </article>
+        <article class="work-project" data-category="site">
           <header class="work-project__info">
             <span class="mono" data-i18n="workSite">Сайт</span>
             <h3 data-i18n="workStep5">Моторум</h3>
@@ -447,7 +466,27 @@
             <img src="assets/img/screens/motorum/01.jpg" width="1440" height="900" alt="Главный экран автосервиса «Моторум»" loading="lazy" data-i18n-alt="workAlt5a">
           </button>
         </article>
-        <article class="work-project">
+        <article class="work-project" data-category="site">
+          <header class="work-project__info">
+            <span class="mono" data-i18n="workSite">Сайт</span>
+            <h3>Misteria</h3>
+            <p data-i18n="workBlurb8">В каталоге бренда можно посмотреть коллекции и выбрать одежду по категориям.</p>
+          </header>
+          <button type="button" class="work-shot work-shot--misteria" data-zoom>
+            <img src="assets/img/screens/misteria.jpg" width="839" height="950" alt="Коллекции и каталог одежды Misteria" loading="lazy" data-i18n-alt="workAlt8">
+          </button>
+        </article>
+        <article class="work-project" data-category="app">
+          <header class="work-project__info">
+            <span class="mono" data-i18n="workService">Веб-сервис</span>
+            <h3>Stellar Burgers</h3>
+            <p data-i18n="workBlurb9">Цена бургера меняется при выборе булки, соусов и начинок.</p>
+          </header>
+          <button type="button" class="work-shot" data-zoom>
+            <img src="assets/img/screens/stellar-burgers.webp" width="640" height="426" alt="Выбор ингредиентов и сумма заказа в Stellar Burgers" loading="lazy" data-i18n-alt="workAlt9">
+          </button>
+        </article>
+        <article class="work-project" data-category="app">
           <header class="work-project__info">
             <span class="mono">React SPA</span>
             <h3 data-i18n="workStep3">Конструктор компетенций</h3>
@@ -457,7 +496,27 @@
             <img src="assets/img/screens/competence/01.jpg" width="1600" height="938" alt="Программы конструктора компетенций" loading="lazy" data-i18n-alt="workAlt3a">
           </button>
         </article>
-        <article class="work-project work-project--plugin">
+        <article class="work-project" data-category="app">
+          <header class="work-project__info">
+            <span class="mono" data-i18n="workChart">Визуализация данных</span>
+            <h3 data-i18n="workStep7">Карта компетенций</h3>
+            <p data-i18n="workBlurb7">Диаграмма показывает, насколько освоена каждая из пяти компетенций.</p>
+          </header>
+          <button type="button" class="work-shot work-shot--map" data-zoom>
+            <img src="assets/img/screens/competency-map.webp" width="640" height="426" alt="Круговая диаграмма прогресса по пяти компетенциям" loading="lazy" data-i18n-alt="workAlt7">
+          </button>
+        </article>
+        <article class="work-project" data-category="site">
+          <header class="work-project__info">
+            <span class="mono" data-i18n="workSite">Сайт</span>
+            <h3>NFTBET</h3>
+            <p data-i18n="workBlurb10">Лендинг с планом развития игровой платформы и условиями продажи NFT.</p>
+          </header>
+          <button type="button" class="work-shot work-shot--nft" data-zoom>
+            <img src="assets/img/screens/nftbet.jpg" width="1024" height="764" alt="Лендинг NFTBET с планом развития и таймером продажи" loading="lazy" data-i18n-alt="workAlt10">
+          </button>
+        </article>
+        <article class="work-project" data-category="moodle">
           <header class="work-project__info">
             <span class="mono" data-i18n="workPlugin">Плагин Moodle</span>
             <h3 data-i18n="workStep1">Дизайнер презентаций</h3>
@@ -467,7 +526,7 @@
             <img src="assets/img/screens/presentation/01.jpg" width="1600" height="891" alt="Домашний экран дизайнера презентаций" loading="lazy" data-i18n-alt="workAlt1a">
           </button>
         </article>
-        <article class="work-project work-project--plugin">
+        <article class="work-project" data-category="moodle">
           <header class="work-project__info">
             <span class="mono" data-i18n="workPlugin">Плагин Moodle</span>
             <h3 data-i18n="workStep2">Конструктор ФОС</h3>
@@ -477,7 +536,7 @@
             <img src="assets/img/screens/fos/03.jpg" width="1280" height="690" alt="Задания конструктора ФОС" loading="lazy" data-i18n-alt="workAlt2c">
           </button>
         </article>
-        <article class="work-project work-project--plugin">
+        <article class="work-project" data-category="moodle">
           <header class="work-project__info">
             <span class="mono" data-i18n="workPlugin">Плагин Moodle</span>
             <h3 data-i18n="workStep4">Конструктор диалогов</h3>
@@ -487,21 +546,7 @@
             <img src="assets/img/screens/chat/03.jpg" width="1600" height="803" alt="Попытка диалога" loading="lazy" data-i18n-alt="workAlt4c">
           </button>
         </article>
-        <article class="work-project work-project--featured">
-          <header class="work-project__info">
-            <span class="mono" data-i18n="workService">Веб-сервис</span>
-            <h3 data-i18n="workStep6">Раздача</h3>
-            <p data-i18n="workBlurb6a">Из расшифровки созвона сервис собирает краткие итоги и список задач.</p>
-          </header>
-          <div class="work-series">
-            <button type="button" class="work-shot" data-zoom>
-              <img src="assets/img/screens/razdacha/01.jpg" width="1024" height="730" alt="Поле для расшифровки встречи" loading="lazy" data-i18n-alt="workAlt6a">
-            </button>
-            <button type="button" class="work-shot" data-zoom>
-              <img src="assets/img/screens/razdacha/03.jpg" width="1024" height="555" alt="Три задачи Анны со статусами и сроками" loading="lazy" data-i18n-alt="workAlt6c">
-            </button>
-          </div>
-        </article>
+        </div>
       </div>
     </div>
   </section>
@@ -571,7 +616,7 @@
   <img alt="">
 </div>
 
-<script type="module" src="i18n.js?v=build71"></script>
-<script type="module" src="fx.js?v=build55"></script>
+<script type="module" src="i18n.js?v=build74"></script>
+<script type="module" src="fx.js?v=build62"></script>
 </body>
 </html>

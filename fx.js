@@ -1,5 +1,5 @@
 /** Motion + lightbox — no pixel dude */
-import { dict } from "./i18n.js?v=build71";
+import { dict } from "./i18n.js?v=build74";
 
 const reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
 const fineHover = window.matchMedia("(hover: hover) and (pointer: fine)");
@@ -18,6 +18,102 @@ function ready() {
     .then(() => requestAnimationFrame(go));
   // hard fallback if fonts hang
   setTimeout(go, 900);
+}
+
+function workGallery() {
+  const work = document.querySelector("#screens");
+  if (!work) return;
+  const stack = work.querySelector(".work-stack");
+  const copy = work.querySelector(".work-copy");
+  const projects = [...stack.querySelectorAll(".work-project")];
+  const desktop = window.matchMedia("(min-width: 960px)");
+  const number = (n) => String(n).padStart(2, "0");
+  let current = projects[0];
+
+  function paint(project) {
+    const info = project.querySelector(".work-project__info");
+    copy.querySelector("[data-work-num]").textContent = number(projects.indexOf(project) + 1);
+    copy.querySelector("[data-work-total]").textContent = number(projects.length);
+    copy.querySelector("[data-work-kind]").textContent = info.querySelector(".mono").textContent;
+    copy.querySelector("[data-work-title]").textContent = info.querySelector("h3").textContent;
+    copy.querySelector("[data-work-blurb]").textContent = info.querySelector("p").textContent;
+  }
+
+  function select(project) {
+    current = project;
+    const at = projects.indexOf(project);
+    projects.forEach((item) => {
+      const depth = projects.indexOf(item) - at;
+      item.hidden = false;
+      item.dataset.depth = depth === 0 ? "0" : depth === 1 ? "1" : depth === 2 ? "2" : "back";
+      item.toggleAttribute("aria-hidden", item !== project);
+      item.querySelectorAll("[data-zoom]").forEach((shot) => {
+        shot.tabIndex = item === project ? 0 : -1;
+      });
+    });
+    paint(project);
+  }
+
+  function step(delta) {
+    const next = (projects.indexOf(current) + delta + projects.length) % projects.length;
+    select(projects[next]);
+  }
+
+  copy.querySelectorAll("[data-step]").forEach((button) => {
+    button.addEventListener("click", () => step(Number(button.dataset.step)));
+  });
+  stack.addEventListener("click", (e) => {
+    const card = e.target.closest(".work-project");
+    if (!card || card === current || card.dataset.depth === "back") return;
+    e.preventDefault();
+    e.stopPropagation();
+    select(card);
+  }, true);
+
+  function ruffle() {
+    if (reduce.matches) return;
+    stack.classList.remove("is-ruffle");
+    void stack.offsetWidth;
+    stack.classList.add("is-ruffle");
+  }
+  stack.addEventListener("animationend", (event) => {
+    if (event.target.dataset.depth !== "2") return;
+    stack.classList.remove("is-ruffle");
+  });
+  let centered = false;
+  let centerRaf = 0;
+  const syncCenter = () => {
+    centerRaf = 0;
+    const rect = stack.getBoundingClientRect();
+    const delta = Math.abs((rect.top + rect.bottom) / 2 - window.innerHeight / 2);
+    const now = centered ? delta <= window.innerHeight * 0.18 : delta <= window.innerHeight * 0.1;
+    if (now && !centered) ruffle();
+    centered = now;
+  };
+  const onCenterScroll = () => {
+    if (centerRaf) return;
+    centerRaf = requestAnimationFrame(syncCenter);
+  };
+  window.addEventListener("scroll", onCenterScroll, { passive: true });
+  window.addEventListener("resize", onCenterScroll);
+  syncCenter();
+
+  let start;
+  stack.addEventListener("touchstart", (e) => {
+    start = e.touches.length === 1 ? e.touches[0] : null;
+  }, { passive: true });
+  stack.addEventListener("touchend", (e) => {
+    if (!start || desktop.matches) return;
+    const dx = e.changedTouches[0].clientX - start.clientX;
+    const dy = e.changedTouches[0].clientY - start.clientY;
+    start = null;
+    if (Math.abs(dx) < 48 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+    step(dx < 0 ? 1 : -1);
+  });
+
+  document.addEventListener("langchange", () => paint(current));
+  select(current);
+  copy.hidden = false;
 }
 
 function lightbox() {
@@ -677,6 +773,7 @@ function contactForm() {
 }
 
 ready();
+workGallery();
 lightbox();
 enter();
 reveals();
